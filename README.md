@@ -93,14 +93,18 @@ Ecommerce-Sales-Analysis/
 # 📈 Dashboard
 The Power BI dashboard is available in the PowerBI folder.
 
-# 📚 Key Learnings
--Through this project, I gained practical experience in:
--Data Cleaning and Preparation.
--Writing SQL queries.
--Working with Python and Pandas.
--Creating interactive Power BI dashboards.
--Understanding business problems through data.
--Converting raw data into meaningful insights.
+## 📚 Key Learnings
+
+Through this project, I gained practical experience in:
+
+- Data Cleaning and Preparation using Excel.
+- Writing SQL queries using PostgreSQL.
+- Using Joins, CTEs and Window Functions.
+- Data Analysis using Python and Pandas.
+- Performing Exploratory Data Analysis (EDA).
+- Creating interactive dashboards using Power BI.
+- Understanding business problems through data.
+- Converting raw data into meaningful insights.
 
 # 👨‍💻 About Me
 
