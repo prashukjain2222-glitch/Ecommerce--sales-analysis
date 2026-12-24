@@ -1,0 +1,1201 @@
+customer_id,customer_name,email,city,state,signup_date,customer_segment
+C01158,Customer_1158,customer1158@example.com,Bengaluru,Karnataka,01-01-2023,Premium
+C00741,Customer_741,customer741@example.com,Mumbai,Maharashtra,02-01-2023,New
+C00744,Customer_744,customer744@example.com,Mumbai,Maharashtra,02-01-2023,Regular
+C00998,Customer_998,customer998@example.com,Ahmedabad,Gujarat,03-01-2023,Regular
+C00647,Customer_647,customer647@example.com,Chennai,Tamil Nadu,05-01-2023,Regular
+C00775,Customer_775,customer775@example.com,Chennai,Tamil Nadu,05-01-2023,Regular
+C00811,Customer_811,customer811@example.com,Hyderabad,Telangana,05-01-2023,New
+C00423,Customer_423,customer423@example.com,Delhi,Delhi,06-01-2023,New
+C00052,Customer_52,customer52@example.com,Ahmedabad,Gujarat,08-01-2023,Premium
+C00595,Customer_595,customer595@example.com,Kolkata,West Bengal,08-01-2023,Premium
+C01101,Customer_1101,customer1101@example.com,Pune,Maharashtra,08-01-2023,Regular
+C00766,Customer_766,customer766@example.com,Mumbai,Maharashtra,10-01-2023,Premium
+C00535,Customer_535,customer535@example.com,Pune,Maharashtra,11-01-2023,New
+C00395,Customer_395,customer395@example.com,Kolkata,West Bengal,13-01-2023,New
+C00841,Customer_841,customer841@example.com,Noida,Uttar Pradesh,13-01-2023,Premium
+C00205,Customer_205,customer205@example.com,Noida,Uttar Pradesh,14-01-2023,Regular
+C00519,Customer_519,customer519@example.com,Meerut,Uttar Pradesh,15-01-2023,Premium
+C00812,Customer_812,customer812@example.com,Noida,Uttar Pradesh,17-01-2023,Regular
+C00239,Customer_239,customer239@example.com,Meerut,Uttar Pradesh,18-01-2023,Regular
+C00683,Customer_683,customer683@example.com,Kolkata,West Bengal,18-01-2023,New
+C00826,Customer_826,customer826@example.com,Bengaluru,Karnataka,19-01-2023,New
+C00797,Customer_797,customer797@example.com,Pune,Maharashtra,20-01-2023,Regular
+C01045,Customer_1045,customer1045@example.com,Hyderabad,Telangana,20-01-2023,New
+C00150,Customer_150,customer150@example.com,Hyderabad,Telangana,22-01-2023,New
+C00270,Customer_270,customer270@example.com,Kolkata,West Bengal,22-01-2023,Regular
+C00085,Customer_85,customer85@example.com,Pune,Maharashtra,23-01-2023,New
+C00136,Customer_136,customer136@example.com,Hyderabad,Telangana,23-01-2023,Premium
+C00872,Customer_872,customer872@example.com,Chennai,Tamil Nadu,24-01-2023,Premium
+C01069,Customer_1069,customer1069@example.com,Kolkata,West Bengal,24-01-2023,New
+C00227,Customer_227,customer227@example.com,Chennai,Tamil Nadu,25-01-2023,Premium
+C00590,Customer_590,customer590@example.com,Hyderabad,Telangana,25-01-2023,Premium
+C00415,Customer_415,customer415@example.com,Meerut,Uttar Pradesh,29-01-2023,New
+C00650,Customer_650,customer650@example.com,Kolkata,West Bengal,30-01-2023,Regular
+C00795,Customer_795,customer795@example.com,Meerut,Uttar Pradesh,30-01-2023,Regular
+C00069,Customer_69,customer69@example.com,Jaipur,Rajasthan,31-01-2023,Regular
+C00972,Customer_972,customer972@example.com,Meerut,Uttar Pradesh,31-01-2023,Premium
+C00768,Customer_768,customer768@example.com,Ahmedabad,Gujarat,01-02-2023,Premium
+C01161,Customer_1161,customer1161@example.com,Mumbai,Maharashtra,04-02-2023,Regular
+C00723,Customer_723,customer723@example.com,Mumbai,Maharashtra,05-02-2023,Premium
+C00422,Customer_422,customer422@example.com,Meerut,Uttar Pradesh,06-02-2023,Regular
+C00485,Customer_485,customer485@example.com,Noida,Uttar Pradesh,06-02-2023,Regular
+C00633,Customer_633,customer633@example.com,Bengaluru,Karnataka,06-02-2023,Premium
+C00164,Customer_164,customer164@example.com,Bengaluru,Karnataka,07-02-2023,New
+C00435,Customer_435,customer435@example.com,Chennai,Tamil Nadu,10-02-2023,Premium
+C00620,Customer_620,customer620@example.com,Hyderabad,Telangana,10-02-2023,Regular
+C01019,Customer_1019,customer1019@example.com,Jaipur,Rajasthan,10-02-2023,New
+C00125,Customer_125,customer125@example.com,Ahmedabad,Gujarat,11-02-2023,Premium
+C00726,Customer_726,customer726@example.com,Hyderabad,Telangana,11-02-2023,New
+C00451,Customer_451,customer451@example.com,Delhi,Delhi,12-02-2023,New
+C00028,Customer_28,customer28@example.com,Chennai,Tamil Nadu,13-02-2023,New
+C00281,Customer_281,customer281@example.com,Kolkata,West Bengal,13-02-2023,New
+C00176,Customer_176,customer176@example.com,Kolkata,West Bengal,14-02-2023,Premium
+C00555,Customer_555,customer555@example.com,Noida,Uttar Pradesh,14-02-2023,New
+C00903,Customer_903,customer903@example.com,Mumbai,Maharashtra,15-02-2023,Premium
+C00763,Customer_763,customer763@example.com,Jaipur,Rajasthan,17-02-2023,Premium
+C00635,Customer_635,customer635@example.com,Noida,Uttar Pradesh,18-02-2023,New
+C00643,Customer_643,customer643@example.com,Pune,Maharashtra,18-02-2023,Regular
+C00759,Customer_759,customer759@example.com,Chennai,Tamil Nadu,18-02-2023,Premium
+C00287,Customer_287,customer287@example.com,Hyderabad,Telangana,19-02-2023,New
+C00732,Customer_732,customer732@example.com,Delhi,Delhi,20-02-2023,Premium
+C00821,Customer_821,customer821@example.com,Lucknow,Uttar Pradesh,20-02-2023,New
+C00988,Customer_988,customer988@example.com,Kolkata,West Bengal,20-02-2023,Premium
+C00292,Customer_292,customer292@example.com,Mumbai,Maharashtra,21-02-2023,Regular
+C00424,Customer_424,customer424@example.com,Mumbai,Maharashtra,21-02-2023,New
+C01139,Customer_1139,customer1139@example.com,Bengaluru,Karnataka,21-02-2023,Regular
+C01157,Customer_1157,customer1157@example.com,Kolkata,West Bengal,22-02-2023,Premium
+C00273,Customer_273,customer273@example.com,Ahmedabad,Gujarat,23-02-2023,New
+C00449,Customer_449,customer449@example.com,Kolkata,West Bengal,24-02-2023,Premium
+C00271,Customer_271,customer271@example.com,Lucknow,Uttar Pradesh,25-02-2023,Regular
+C00513,Customer_513,customer513@example.com,Ahmedabad,Gujarat,25-02-2023,New
+C00429,Customer_429,customer429@example.com,Bengaluru,Karnataka,27-02-2023,Regular
+C00075,Customer_75,customer75@example.com,Ahmedabad,Gujarat,28-02-2023,Regular
+C00568,Customer_568,customer568@example.com,Jaipur,Rajasthan,28-02-2023,Regular
+C00735,Customer_735,customer735@example.com,Ahmedabad,Gujarat,02-03-2023,Premium
+C01001,Customer_1001,customer1001@example.com,Meerut,Uttar Pradesh,04-03-2023,New
+C00018,Customer_18,customer18@example.com,Meerut,Uttar Pradesh,05-03-2023,Regular
+C00728,Customer_728,customer728@example.com,Kolkata,West Bengal,07-03-2023,New
+C00259,Customer_259,customer259@example.com,Meerut,Uttar Pradesh,08-03-2023,Premium
+C00681,Customer_681,customer681@example.com,Delhi,Delhi,09-03-2023,New
+C01156,Customer_1156,customer1156@example.com,Hyderabad,Telangana,09-03-2023,Regular
+C01116,Customer_1116,customer1116@example.com,Jaipur,Rajasthan,11-03-2023,Premium
+C00917,Customer_917,customer917@example.com,Jaipur,Rajasthan,13-03-2023,New
+C00511,Customer_511,customer511@example.com,Delhi,Delhi,14-03-2023,Regular
+C00794,Customer_794,customer794@example.com,Ahmedabad,Gujarat,20-03-2023,New
+C00548,Customer_548,customer548@example.com,Hyderabad,Telangana,22-03-2023,Regular
+C00140,Customer_140,customer140@example.com,Delhi,Delhi,24-03-2023,New
+C00123,Customer_123,customer123@example.com,Jaipur,Rajasthan,26-03-2023,Premium
+C00339,Customer_339,customer339@example.com,Kolkata,West Bengal,26-03-2023,New
+C00561,Customer_561,customer561@example.com,Delhi,Delhi,26-03-2023,Premium
+C00628,Customer_628,customer628@example.com,Jaipur,Rajasthan,26-03-2023,Regular
+C00664,Customer_664,customer664@example.com,Lucknow,Uttar Pradesh,26-03-2023,New
+C01183,Customer_1183,customer1183@example.com,Ahmedabad,Gujarat,27-03-2023,New
+C00098,Customer_98,customer98@example.com,Noida,Uttar Pradesh,29-03-2023,Premium
+C00364,Customer_364,customer364@example.com,Lucknow,Uttar Pradesh,29-03-2023,New
+C00086,Customer_86,customer86@example.com,Mumbai,Maharashtra,01-04-2023,Premium
+C00413,Customer_413,customer413@example.com,Jaipur,Rajasthan,01-04-2023,Regular
+C00455,Customer_455,customer455@example.com,Pune,Maharashtra,02-04-2023,Premium
+C01041,Customer_1041,customer1041@example.com,Ahmedabad,Gujarat,02-04-2023,Regular
+C01170,Customer_1170,customer1170@example.com,Delhi,Delhi,03-04-2023,Regular
+C00005,Customer_5,customer5@example.com,Bengaluru,Karnataka,05-04-2023,Premium
+C00188,Customer_188,customer188@example.com,Meerut,Uttar Pradesh,05-04-2023,Premium
+C00845,Customer_845,customer845@example.com,Noida,Uttar Pradesh,05-04-2023,Regular
+C00337,Customer_337,customer337@example.com,Jaipur,Rajasthan,06-04-2023,New
+C00350,Customer_350,customer350@example.com,Delhi,Delhi,06-04-2023,Regular
+C01133,Customer_1133,customer1133@example.com,Mumbai,Maharashtra,06-04-2023,Premium
+C00109,Customer_109,customer109@example.com,Delhi,Delhi,07-04-2023,Regular
+C00921,Customer_921,customer921@example.com,Chennai,Tamil Nadu,07-04-2023,New
+C01153,Customer_1153,customer1153@example.com,Meerut,Uttar Pradesh,07-04-2023,Regular
+C00894,Customer_894,customer894@example.com,Bengaluru,Karnataka,09-04-2023,Regular
+C00294,Customer_294,customer294@example.com,Lucknow,Uttar Pradesh,10-04-2023,Premium
+C00869,Customer_869,customer869@example.com,Kolkata,West Bengal,10-04-2023,Premium
+C00940,Customer_940,customer940@example.com,Lucknow,Uttar Pradesh,11-04-2023,New
+C00290,Customer_290,customer290@example.com,Meerut,Uttar Pradesh,12-04-2023,Regular
+C00718,Customer_718,customer718@example.com,Hyderabad,Telangana,12-04-2023,New
+C00129,Customer_129,customer129@example.com,Lucknow,Uttar Pradesh,14-04-2023,New
+C00725,Customer_725,customer725@example.com,Lucknow,Uttar Pradesh,14-04-2023,Premium
+C00583,Customer_583,customer583@example.com,Kolkata,West Bengal,15-04-2023,New
+C00865,Customer_865,customer865@example.com,Chennai,Tamil Nadu,15-04-2023,Premium
+C00230,Customer_230,customer230@example.com,Meerut,Uttar Pradesh,16-04-2023,Premium
+C00258,Customer_258,customer258@example.com,Noida,Uttar Pradesh,16-04-2023,New
+C00409,Customer_409,customer409@example.com,Delhi,Delhi,17-04-2023,Premium
+C00161,Customer_161,customer161@example.com,Hyderabad,Telangana,18-04-2023,New
+C00155,Customer_155,customer155@example.com,Hyderabad,Telangana,19-04-2023,Premium
+C00240,Customer_240,customer240@example.com,Jaipur,Rajasthan,20-04-2023,New
+C00636,Customer_636,customer636@example.com,Pune,Maharashtra,20-04-2023,Regular
+C00404,Customer_404,customer404@example.com,Kolkata,West Bengal,21-04-2023,Premium
+C00769,Customer_769,customer769@example.com,Mumbai,Maharashtra,21-04-2023,Premium
+C00908,Customer_908,customer908@example.com,Meerut,Uttar Pradesh,21-04-2023,Regular
+C00733,Customer_733,customer733@example.com,Meerut,Uttar Pradesh,22-04-2023,Regular
+C01122,Customer_1122,customer1122@example.com,Chennai,Tamil Nadu,22-04-2023,Premium
+C00742,Customer_742,customer742@example.com,Hyderabad,Telangana,23-04-2023,unknown
+C00060,Customer_60,customer60@example.com,Bengaluru,Karnataka,25-04-2023,New
+C00608,Customer_608,customer608@example.com,Delhi,Delhi,25-04-2023,Premium
+C00269,Customer_269,customer269@example.com,Chennai,Tamil Nadu,26-04-2023,Premium
+C00510,Customer_510,customer510@example.com,Delhi,Delhi,26-04-2023,Regular
+C01107,Customer_1107,customer1107@example.com,Jaipur,Rajasthan,26-04-2023,Premium
+C00363,Customer_363,customer363@example.com,Ahmedabad,Gujarat,28-04-2023,New
+C00099,Customer_99,customer99@example.com,Pune,Maharashtra,29-04-2023,Premium
+C00389,Customer_389,customer389@example.com,Chennai,Tamil Nadu,29-04-2023,Regular
+C00973,Customer_973,customer973@example.com,Pune,Maharashtra,29-04-2023,Regular
+C01182,Customer_1182,customer1182@example.com,Noida,Uttar Pradesh,29-04-2023,Premium
+C00362,Customer_362,customer362@example.com,Meerut,Uttar Pradesh,30-04-2023,Regular
+C00473,Customer_473,customer473@example.com,Mumbai,Maharashtra,30-04-2023,Regular
+C00525,Customer_525,customer525@example.com,Lucknow,Uttar Pradesh,30-04-2023,New
+C00938,Customer_938,customer938@example.com,Pune,Maharashtra,01-05-2023,Regular
+C00209,Customer_209,customer209@example.com,Noida,Uttar Pradesh,02-05-2023,New
+C00392,Customer_392,customer392@example.com,Mumbai,Maharashtra,02-05-2023,New
+C00193,Customer_193,customer193@example.com,Delhi,Delhi,03-05-2023,New
+C00218,Customer_218,customer218@example.com,Chennai,Tamil Nadu,04-05-2023,New
+C00619,Customer_619,customer619@example.com,Delhi,Delhi,04-05-2023,Regular
+C00437,Customer_437,customer437@example.com,Mumbai,Maharashtra,05-05-2023,Premium
+C00964,Customer_964,customer964@example.com,Pune,Maharashtra,06-05-2023,Premium
+C01040,Customer_1040,customer1040@example.com,Hyderabad,Telangana,06-05-2023,Regular
+C00805,Customer_805,customer805@example.com,Bengaluru,Karnataka,07-05-2023,New
+C00815,Customer_815,customer815@example.com,Pune,Maharashtra,07-05-2023,New
+C00009,Customer_9,customer9@example.com,Kolkata,West Bengal,09-05-2023,New
+C00037,Customer_37,customer37@example.com,Chennai,Tamil Nadu,10-05-2023,Regular
+C01003,Customer_1003,customer1003@example.com,Ahmedabad,Gujarat,10-05-2023,New
+C01052,Customer_1052,customer1052@example.com,Bengaluru,Karnataka,10-05-2023,New
+C00207,Customer_207,customer207@example.com,Hyderabad,Telangana,12-05-2023,Premium
+C00217,Customer_217,customer217@example.com,Ahmedabad,Gujarat,12-05-2023,New
+C00888,Customer_888,customer888@example.com,Ahmedabad,Gujarat,12-05-2023,New
+C00963,Customer_963,customer963@example.com,Pune,Maharashtra,12-05-2023,Regular
+C00335,Customer_335,customer335@example.com,Noida,Uttar Pradesh,13-05-2023,Regular
+C00302,Customer_302,customer302@example.com,Lucknow,Uttar Pradesh,15-05-2023,Premium
+C00474,Customer_474,customer474@example.com,Noida,Uttar Pradesh,15-05-2023,Premium
+C00679,Customer_679,customer679@example.com,Pune,Maharashtra,15-05-2023,New
+C00671,Customer_671,customer671@example.com,Kolkata,West Bengal,17-05-2023,New
+C00341,Customer_341,customer341@example.com,Lucknow,Uttar Pradesh,18-05-2023,New
+C00918,Customer_918,customer918@example.com,Pune,Maharashtra,18-05-2023,Premium
+C01117,Customer_1117,customer1117@example.com,Noida,Uttar Pradesh,18-05-2023,Premium
+C01189,Customer_1189,customer1189@example.com,Meerut,Uttar Pradesh,18-05-2023,Regular
+C00764,Customer_764,customer764@example.com,Hyderabad,Telangana,19-05-2023,Premium
+C01054,Customer_1054,customer1054@example.com,Ahmedabad,Gujarat,19-05-2023,Regular
+C01105,Customer_1105,customer1105@example.com,Bengaluru,Karnataka,19-05-2023,New
+C00050,Customer_50,customer50@example.com,Jaipur,Rajasthan,20-05-2023,Premium
+C00059,Customer_59,customer59@example.com,Delhi,Delhi,20-05-2023,Regular
+C00310,Customer_310,customer310@example.com,Delhi,Delhi,20-05-2023,Regular
+C00153,Customer_153,customer153@example.com,Kolkata,West Bengal,21-05-2023,Premium
+C00231,Customer_231,customer231@example.com,Lucknow,Uttar Pradesh,21-05-2023,Premium
+C00545,Customer_545,customer545@example.com,Jaipur,Rajasthan,22-05-2023,New
+C00204,Customer_204,customer204@example.com,Chennai,Tamil Nadu,24-05-2023,Regular
+C00264,Customer_264,customer264@example.com,Noida,Uttar Pradesh,24-05-2023,New
+C00417,Customer_417,customer417@example.com,Chennai,Tamil Nadu,24-05-2023,New
+C00806,Customer_806,customer806@example.com,Ahmedabad,Gujarat,24-05-2023,New
+C01151,Customer_1151,customer1151@example.com,Hyderabad,Telangana,24-05-2023,Premium
+C00128,Customer_128,customer128@example.com,Jaipur,Rajasthan,25-05-2023,New
+C00462,Customer_462,customer462@example.com,Chennai,Tamil Nadu,26-05-2023,New
+C00261,Customer_261,customer261@example.com,Pune,Maharashtra,27-05-2023,New
+C01165,Customer_1165,customer1165@example.com,Delhi,Delhi,27-05-2023,Regular
+C00376,Customer_376,customer376@example.com,Noida,Uttar Pradesh,28-05-2023,New
+C00469,Customer_469,customer469@example.com,Mumbai,Maharashtra,29-05-2023,Regular
+C00849,Customer_849,customer849@example.com,Chennai,Tamil Nadu,30-05-2023,Premium
+C00552,Customer_552,customer552@example.com,Noida,Uttar Pradesh,31-05-2023,New
+C00762,Customer_762,customer762@example.com,Bengaluru,Karnataka,31-05-2023,Premium
+C00091,Customer_91,customer91@example.com,Noida,Uttar Pradesh,02-06-2023,New
+C00985,Customer_985,customer985@example.com,Meerut,Uttar Pradesh,02-06-2023,Regular
+C01004,Customer_1004,customer1004@example.com,Chennai,Tamil Nadu,02-06-2023,New
+C00195,Customer_195,customer195@example.com,Meerut,Uttar Pradesh,03-06-2023,Premium
+C00268,Customer_268,customer268@example.com,Kolkata,West Bengal,03-06-2023,Premium
+C00523,Customer_523,customer523@example.com,Lucknow,Uttar Pradesh,03-06-2023,Premium
+C01111,Customer_1111,customer1111@example.com,Noida,Uttar Pradesh,03-06-2023,New
+C01154,Customer_1154,customer1154@example.com,Hyderabad,Telangana,03-06-2023,Premium
+C00029,Customer_29,customer29@example.com,Kolkata,West Bengal,04-06-2023,New
+C00442,Customer_442,customer442@example.com,Chennai,Tamil Nadu,05-06-2023,Premium
+C00703,Customer_703,customer703@example.com,Bengaluru,Karnataka,05-06-2023,Regular
+C00375,Customer_375,customer375@example.com,Hyderabad,Telangana,07-06-2023,Regular
+C00927,Customer_927,customer927@example.com,Chennai,Tamil Nadu,10-06-2023,Premium
+C00089,Customer_89,customer89@example.com,Lucknow,Uttar Pradesh,11-06-2023,New
+C00954,Customer_954,customer954@example.com,Hyderabad,Telangana,11-06-2023,Regular
+C00778,Customer_778,customer778@example.com,Chennai,Tamil Nadu,12-06-2023,Regular
+C00889,Customer_889,customer889@example.com,Hyderabad,Telangana,12-06-2023,New
+C00538,Customer_538,customer538@example.com,Chennai,Tamil Nadu,13-06-2023,New
+C00968,Customer_968,customer968@example.com,Mumbai,Maharashtra,13-06-2023,Premium
+C00175,Customer_175,customer175@example.com,Bengaluru,Karnataka,14-06-2023,New
+C00266,Customer_266,customer266@example.com,Jaipur,Rajasthan,15-06-2023,Premium
+C00539,Customer_539,customer539@example.com,Lucknow,Uttar Pradesh,15-06-2023,Premium
+C00798,Customer_798,customer798@example.com,Lucknow,Uttar Pradesh,15-06-2023,Premium
+C00925,Customer_925,customer925@example.com,Kolkata,West Bengal,15-06-2023,New
+C00084,Customer_84,customer84@example.com,Hyderabad,Telangana,16-06-2023,Regular
+C01100,Customer_1100,customer1100@example.com,Kolkata,West Bengal,17-06-2023,New
+C01164,Customer_1164,customer1164@example.com,Pune,Maharashtra,18-06-2023,New
+C00131,Customer_131,customer131@example.com,Ahmedabad,Gujarat,20-06-2023,Premium
+C00352,Customer_352,customer352@example.com,Bengaluru,Karnataka,21-06-2023,Regular
+C00516,Customer_516,customer516@example.com,Chennai,Tamil Nadu,22-06-2023,Premium
+C00808,Customer_808,customer808@example.com,Delhi,Delhi,22-06-2023,Regular
+C00454,Customer_454,customer454@example.com,Pune,Maharashtra,23-06-2023,New
+C00272,Customer_272,customer272@example.com,Bengaluru,Karnataka,24-06-2023,Regular
+C01185,Customer_1185,customer1185@example.com,Mumbai,Maharashtra,25-06-2023,Premium
+C00115,Customer_115,customer115@example.com,Kolkata,West Bengal,26-06-2023,New
+C01124,Customer_1124,customer1124@example.com,Kolkata,West Bengal,26-06-2023,New
+C01184,Customer_1184,customer1184@example.com,Pune,Maharashtra,26-06-2023,New
+C00587,Customer_587,customer587@example.com,Pune,Maharashtra,27-06-2023,Regular
+C01016,Customer_1016,customer1016@example.com,Kolkata,West Bengal,27-06-2023,New
+C00851,Customer_851,customer851@example.com,Hyderabad,Telangana,28-06-2023,Regular
+C00196,Customer_196,customer196@example.com,Lucknow,Uttar Pradesh,29-06-2023,Regular
+C00943,Customer_943,customer943@example.com,Jaipur,Rajasthan,29-06-2023,Regular
+C00553,Customer_553,customer553@example.com,Hyderabad,Telangana,30-06-2023,New
+C00282,Customer_282,customer282@example.com,Chennai,Tamil Nadu,01-07-2023,New
+C00456,Customer_456,customer456@example.com,Ahmedabad,Gujarat,03-07-2023,New
+C00716,Customer_716,customer716@example.com,Chennai,Tamil Nadu,05-07-2023,New
+C00899,Customer_899,customer899@example.com,Noida,Uttar Pradesh,05-07-2023,Premium
+C00663,Customer_663,customer663@example.com,Meerut,Uttar Pradesh,07-07-2023,New
+C00980,Customer_980,customer980@example.com,Jaipur,Rajasthan,07-07-2023,Premium
+C00767,Customer_767,customer767@example.com,Noida,Uttar Pradesh,08-07-2023,Premium
+C00036,Customer_36,customer36@example.com,Ahmedabad,Gujarat,09-07-2023,Regular
+C00589,Customer_589,customer589@example.com,Hyderabad,Telangana,11-07-2023,New
+C01110,Customer_1110,customer1110@example.com,Hyderabad,Telangana,12-07-2023,Premium
+C01196,Customer_1196,customer1196@example.com,Chennai,Tamil Nadu,12-07-2023,New
+C00444,Customer_444,customer444@example.com,Delhi,Delhi,13-07-2023,Regular
+C00026,Customer_26,customer26@example.com,Ahmedabad,Gujarat,14-07-2023,Regular
+C00199,Customer_199,customer199@example.com,Delhi,Delhi,16-07-2023,Premium
+C00885,Customer_885,customer885@example.com,Delhi,Delhi,16-07-2023,Premium
+C01047,Customer_1047,customer1047@example.com,Ahmedabad,Gujarat,17-07-2023,Regular
+C00419,Customer_419,customer419@example.com,Ahmedabad,Gujarat,18-07-2023,Regular
+C00051,Customer_51,customer51@example.com,Ahmedabad,Gujarat,19-07-2023,New
+C00213,Customer_213,customer213@example.com,Chennai,Tamil Nadu,19-07-2023,Premium
+C00852,Customer_852,customer852@example.com,Lucknow,Uttar Pradesh,19-07-2023,Premium
+C00436,Customer_436,customer436@example.com,Chennai,Tamil Nadu,21-07-2023,New
+C00682,Customer_682,customer682@example.com,Pune,Maharashtra,21-07-2023,Premium
+C00112,Customer_112,customer112@example.com,Lucknow,Uttar Pradesh,22-07-2023,Premium
+C00332,Customer_332,customer332@example.com,Delhi,Delhi,22-07-2023,Regular
+C00898,Customer_898,customer898@example.com,Chennai,Tamil Nadu,22-07-2023,Premium
+C01058,Customer_1058,customer1058@example.com,Lucknow,Uttar Pradesh,22-07-2023,Regular
+C00870,Customer_870,customer870@example.com,Delhi,Delhi,24-07-2023,Premium
+C00936,Customer_936,customer936@example.com,Delhi,Delhi,26-07-2023,Regular
+C00737,Customer_737,customer737@example.com,Chennai,Tamil Nadu,27-07-2023,Regular
+C00970,Customer_970,customer970@example.com,Noida,Uttar Pradesh,27-07-2023,Regular
+C01180,Customer_1180,customer1180@example.com,Jaipur,Rajasthan,28-07-2023,Premium
+C00536,Customer_536,customer536@example.com,Lucknow,Uttar Pradesh,29-07-2023,Premium
+C00994,Customer_994,customer994@example.com,Ahmedabad,Gujarat,31-07-2023,Regular
+C00855,Customer_855,customer855@example.com,Bengaluru,Karnataka,01-08-2023,New
+C00071,Customer_71,customer71@example.com,Noida,Uttar Pradesh,03-08-2023,Regular
+C00791,Customer_791,customer791@example.com,Hyderabad,Telangana,05-08-2023,Regular
+C00482,Customer_482,customer482@example.com,Meerut,Uttar Pradesh,06-08-2023,Premium
+C01097,Customer_1097,customer1097@example.com,Hyderabad,Telangana,07-08-2023,Regular
+C01179,Customer_1179,customer1179@example.com,Pune,Maharashtra,08-08-2023,Regular
+C01197,Customer_1197,customer1197@example.com,Jaipur,Rajasthan,09-08-2023,New
+C00488,Customer_488,customer488@example.com,Mumbai,Maharashtra,14-08-2023,Regular
+C00039,Customer_39,customer39@example.com,Hyderabad,Telangana,15-08-2023,Premium
+C00016,Customer_16,customer16@example.com,Chennai,Tamil Nadu,16-08-2023,Premium
+C00756,Customer_756,customer756@example.com,Pune,Maharashtra,17-08-2023,New
+C00206,Customer_206,customer206@example.com,Bengaluru,Karnataka,18-08-2023,New
+C00163,Customer_163,customer163@example.com,Noida,Uttar Pradesh,19-08-2023,New
+C00828,Customer_828,customer828@example.com,Mumbai,Maharashtra,20-08-2023,New
+C00243,Customer_243,customer243@example.com,Chennai,Tamil Nadu,21-08-2023,New
+C00313,Customer_313,customer313@example.com,Jaipur,Rajasthan,21-08-2023,Premium
+C00556,Customer_556,customer556@example.com,Jaipur,Rajasthan,21-08-2023,New
+C00074,Customer_74,customer74@example.com,Delhi,Delhi,22-08-2023,Regular
+C00644,Customer_644,customer644@example.com,Meerut,Uttar Pradesh,23-08-2023,New
+C00693,Customer_693,customer693@example.com,Pune,Maharashtra,24-08-2023,Premium
+C00255,Customer_255,customer255@example.com,Hyderabad,Telangana,25-08-2023,New
+C00283,Customer_283,customer283@example.com,Meerut,Uttar Pradesh,25-08-2023,New
+C00654,Customer_654,customer654@example.com,Hyderabad,Telangana,26-08-2023,Regular
+C00427,Customer_427,customer427@example.com,Noida,Uttar Pradesh,27-08-2023,Premium
+C00192,Customer_192,customer192@example.com,Noida,Uttar Pradesh,29-08-2023,Regular
+C00416,Customer_416,customer416@example.com,Bengaluru,Karnataka,29-08-2023,Premium
+C01091,Customer_1091,customer1091@example.com,Lucknow,Uttar Pradesh,29-08-2023,Regular
+C00701,Customer_701,customer701@example.com,Meerut,Uttar Pradesh,30-08-2023,Regular
+C00771,Customer_771,customer771@example.com,Chennai,Tamil Nadu,30-08-2023,Premium
+C00753,Customer_753,customer753@example.com,Jaipur,Rajasthan,31-08-2023,New
+C00562,Customer_562,customer562@example.com,Hyderabad,Telangana,01-09-2023,Regular
+C00893,Customer_893,customer893@example.com,Lucknow,Uttar Pradesh,01-09-2023,New
+C00953,Customer_953,customer953@example.com,Hyderabad,Telangana,02-09-2023,Regular
+C01081,Customer_1081,customer1081@example.com,Ahmedabad,Gujarat,02-09-2023,Premium
+C00946,Customer_946,customer946@example.com,Bengaluru,Karnataka,03-09-2023,Premium
+C00727,Customer_727,customer727@example.com,Delhi,Delhi,04-09-2023,New
+C01050,Customer_1050,customer1050@example.com,Ahmedabad,Gujarat,04-09-2023,Premium
+C00254,Customer_254,customer254@example.com,Kolkata,West Bengal,05-09-2023,Regular
+C00952,Customer_952,customer952@example.com,Lucknow,Uttar Pradesh,06-09-2023,Premium
+C00284,Customer_284,customer284@example.com,Bengaluru,Karnataka,07-09-2023,Regular
+C00909,Customer_909,customer909@example.com,Bengaluru,Karnataka,10-09-2023,Regular
+C00348,Customer_348,customer348@example.com,Mumbai,Maharashtra,11-09-2023,New
+C00830,Customer_830,customer830@example.com,Meerut,Uttar Pradesh,11-09-2023,Regular
+C00926,Customer_926,customer926@example.com,Delhi,Delhi,11-09-2023,Premium
+C00971,Customer_971,customer971@example.com,Mumbai,Maharashtra,11-09-2023,New
+C00781,Customer_781,customer781@example.com,Hyderabad,Telangana,12-09-2023,New
+C00173,Customer_173,customer173@example.com,Meerut,Uttar Pradesh,13-09-2023,Regular
+C01063,Customer_1063,customer1063@example.com,Lucknow,Uttar Pradesh,13-09-2023,Regular
+C01094,Customer_1094,customer1094@example.com,Hyderabad,Telangana,15-09-2023,New
+C01173,Customer_1173,customer1173@example.com,Jaipur,Rajasthan,15-09-2023,Regular
+C00902,Customer_902,customer902@example.com,Chennai,Tamil Nadu,17-09-2023,New
+C00751,Customer_751,customer751@example.com,Kolkata,West Bengal,18-09-2023,New
+C00190,Customer_190,customer190@example.com,Pune,Maharashtra,20-09-2023,New
+C00941,Customer_941,customer941@example.com,Pune,Maharashtra,22-09-2023,New
+C00103,Customer_103,customer103@example.com,Chennai,Tamil Nadu,23-09-2023,New
+C00146,Customer_146,customer146@example.com,Ahmedabad,Gujarat,24-09-2023,New
+C00309,Customer_309,customer309@example.com,Bengaluru,Karnataka,24-09-2023,Regular
+C00372,Customer_372,customer372@example.com,Jaipur,Rajasthan,28-09-2023,New
+C00445,Customer_445,customer445@example.com,Unknown,Delhi,28-09-2023,Regular
+C01119,Customer_1119,customer1119@example.com,Bengaluru,Karnataka,28-09-2023,New
+C00108,Customer_108,customer108@example.com,Lucknow,Uttar Pradesh,30-09-2023,Regular
+C00820,Customer_820,customer820@example.com,Bengaluru,Karnataka,01-10-2023,Regular
+C00661,Customer_661,customer661@example.com,Mumbai,Maharashtra,02-10-2023,New
+C01053,Customer_1053,customer1053@example.com,Meerut,Uttar Pradesh,03-10-2023,New
+C00475,Customer_475,customer475@example.com,Noida,Uttar Pradesh,06-10-2023,Regular
+C00596,Customer_596,customer596@example.com,Pune,Maharashtra,06-10-2023,Regular
+C00897,Customer_897,customer897@example.com,Pune,Maharashtra,06-10-2023,New
+C00514,Customer_514,customer514@example.com,Delhi,Delhi,08-10-2023,Regular
+C01000,Customer_1000,customer1000@example.com,Hyderabad,Telangana,08-10-2023,Regular
+C00076,Customer_76,customer76@example.com,Meerut,Uttar Pradesh,09-10-2023,Premium
+C00157,Customer_157,customer157@example.com,Mumbai,Maharashtra,09-10-2023,Premium
+C00407,Customer_407,customer407@example.com,Lucknow,Uttar Pradesh,11-10-2023,New
+C00705,Customer_705,customer705@example.com,Delhi,Delhi,11-10-2023,Premium
+C01055,Customer_1055,customer1055@example.com,Hyderabad,Telangana,11-10-2023,Premium
+C00267,Customer_267,customer267@example.com,Mumbai,Maharashtra,12-10-2023,Regular
+C00691,Customer_691,customer691@example.com,Noida,Uttar Pradesh,12-10-2023,Premium
+C00225,Customer_225,customer225@example.com,Kolkata,West Bengal,14-10-2023,New
+C00048,Customer_48,customer48@example.com,Meerut,Uttar Pradesh,16-10-2023,Regular
+C00330,Customer_330,customer330@example.com,Delhi,Delhi,16-10-2023,New
+C00615,Customer_615,customer615@example.com,Mumbai,Maharashtra,16-10-2023,New
+C01093,Customer_1093,customer1093@example.com,Jaipur,Rajasthan,17-10-2023,Regular
+C01199,Customer_1199,customer1199@example.com,Noida,Uttar Pradesh,17-10-2023,Regular
+C00171,Customer_171,customer171@example.com,Jaipur,Rajasthan,18-10-2023,Regular
+C00557,Customer_557,customer557@example.com,Bengaluru,Karnataka,20-10-2023,New
+C00077,Customer_77,customer77@example.com,Noida,Uttar Pradesh,21-10-2023,Premium
+C00823,Customer_823,customer823@example.com,Mumbai,Maharashtra,22-10-2023,New
+C00910,Customer_910,customer910@example.com,Mumbai,Maharashtra,22-10-2023,Premium
+C00398,Customer_398,customer398@example.com,Chennai,Tamil Nadu,23-10-2023,Premium
+C00319,Customer_319,customer319@example.com,Bengaluru,Karnataka,24-10-2023,Premium
+C00669,Customer_669,customer669@example.com,Jaipur,Rajasthan,24-10-2023,New
+C00931,Customer_931,customer931@example.com,Lucknow,Uttar Pradesh,24-10-2023,Premium
+C00658,Customer_658,customer658@example.com,Meerut,Uttar Pradesh,26-10-2023,Premium
+C00700,Customer_700,customer700@example.com,Delhi,Delhi,27-10-2023,New
+C00221,Customer_221,customer221@example.com,Noida,Uttar Pradesh,28-10-2023,New
+C00095,Customer_95,customer95@example.com,Bengaluru,Karnataka,29-10-2023,New
+C00401,Customer_401,customer401@example.com,Delhi,Delhi,29-10-2023,Regular
+C00464,Customer_464,customer464@example.com,Kolkata,West Bengal,29-10-2023,Premium
+C00738,Customer_738,customer738@example.com,Noida,Uttar Pradesh,30-10-2023,Premium
+C01026,Customer_1026,customer1026@example.com,Bengaluru,Karnataka,30-10-2023,Regular
+C00068,Customer_68,customer68@example.com,Ahmedabad,Gujarat,31-10-2023,Regular
+C00476,Customer_476,customer476@example.com,Mumbai,Maharashtra,01-11-2023,New
+C00919,Customer_919,customer919@example.com,Noida,Uttar Pradesh,01-11-2023,Premium
+C00113,Customer_113,customer113@example.com,Lucknow,Uttar Pradesh,02-11-2023,Regular
+C00593,Customer_593,customer593@example.com,Chennai,Tamil Nadu,04-11-2023,Regular
+C00200,Customer_200,customer200@example.com,Hyderabad,Telangana,07-11-2023,Regular
+C00263,Customer_263,customer263@example.com,Hyderabad,Telangana,07-11-2023,New
+C00530,Customer_530,customer530@example.com,Chennai,Tamil Nadu,07-11-2023,Regular
+C00044,Customer_44,customer44@example.com,Mumbai,Maharashtra,09-11-2023,Premium
+C00731,Customer_731,customer731@example.com,Ahmedabad,Gujarat,09-11-2023,Regular
+C00517,Customer_517,customer517@example.com,Lucknow,Uttar Pradesh,10-11-2023,Premium
+C00374,Customer_374,customer374@example.com,Kolkata,West Bengal,11-11-2023,Premium
+C00507,Customer_507,customer507@example.com,Bengaluru,Karnataka,11-11-2023,Premium
+C00184,Customer_184,customer184@example.com,Chennai,Tamil Nadu,12-11-2023,New
+C00494,Customer_494,customer494@example.com,Jaipur,Rajasthan,13-11-2023,Premium
+C00169,Customer_169,customer169@example.com,Noida,Uttar Pradesh,14-11-2023,Premium
+C00277,Customer_277,customer277@example.com,Ahmedabad,Gujarat,14-11-2023,Premium
+C00484,Customer_484,customer484@example.com,Jaipur,Rajasthan,14-11-2023,New
+C00793,Customer_793,customer793@example.com,Jaipur,Rajasthan,14-11-2023,Premium
+C00802,Customer_802,customer802@example.com,Ahmedabad,Gujarat,14-11-2023,Regular
+C00788,Customer_788,customer788@example.com,Mumbai,Maharashtra,15-11-2023,Regular
+C01136,Customer_1136,customer1136@example.com,Hyderabad,Telangana,15-11-2023,Regular
+C00878,Customer_878,customer878@example.com,Jaipur,Rajasthan,16-11-2023,Regular
+C01008,Customer_1008,customer1008@example.com,Jaipur,Rajasthan,16-11-2023,Premium
+C01065,Customer_1065,customer1065@example.com,Delhi,Delhi,17-11-2023,Regular
+C00975,Customer_975,customer975@example.com,Delhi,Delhi,18-11-2023,New
+C01146,Customer_1146,customer1146@example.com,Pune,Maharashtra,18-11-2023,New
+C00702,Customer_702,customer702@example.com,Hyderabad,Telangana,19-11-2023,New
+C00752,Customer_752,customer752@example.com,Bengaluru,Karnataka,19-11-2023,New
+C01076,Customer_1076,customer1076@example.com,Hyderabad,Telangana,19-11-2023,New
+C00033,Customer_33,customer33@example.com,Pune,Maharashtra,22-11-2023,Premium
+C00694,Customer_694,customer694@example.com,Kolkata,West Bengal,22-11-2023,New
+C01046,Customer_1046,customer1046@example.com,Meerut,Uttar Pradesh,23-11-2023,Premium
+C00316,Customer_316,customer316@example.com,Lucknow,Uttar Pradesh,24-11-2023,Premium
+C00323,Customer_323,customer323@example.com,Ahmedabad,Gujarat,25-11-2023,Premium
+C00127,Customer_127,customer127@example.com,Bengaluru,Karnataka,26-11-2023,Regular
+C00757,Customer_757,customer757@example.com,Lucknow,Uttar Pradesh,27-11-2023,Premium
+C00147,Customer_147,customer147@example.com,Noida,Uttar Pradesh,28-11-2023,Regular
+C00369,Customer_369,customer369@example.com,Lucknow,Uttar Pradesh,30-11-2023,New
+C00747,Customer_747,customer747@example.com,Delhi,Delhi,30-11-2023,New
+C00515,Customer_515,customer515@example.com,Kolkata,West Bengal,01-12-2023,Premium
+C01080,Customer_1080,customer1080@example.com,Ahmedabad,Gujarat,01-12-2023,New
+C01102,Customer_1102,customer1102@example.com,Delhi,Delhi,03-12-2023,Regular
+C00571,Customer_571,customer571@example.com,Meerut,Uttar Pradesh,05-12-2023,New
+C00588,Customer_588,customer588@example.com,Delhi,Delhi,05-12-2023,New
+C00891,Customer_891,customer891@example.com,Delhi,Delhi,06-12-2023,New
+C00950,Customer_950,customer950@example.com,Lucknow,Uttar Pradesh,06-12-2023,New
+C00580,Customer_580,customer580@example.com,Pune,Maharashtra,07-12-2023,Regular
+C00665,Customer_665,customer665@example.com,Lucknow,Uttar Pradesh,08-12-2023,Premium
+C00987,Customer_987,customer987@example.com,Lucknow,Uttar Pradesh,08-12-2023,Premium
+C00989,Customer_989,customer989@example.com,Noida,Uttar Pradesh,09-12-2023,Regular
+C01015,Customer_1015,customer1015@example.com,Kolkata,West Bengal,09-12-2023,New
+C01037,Customer_1037,customer1037@example.com,Pune,Maharashtra,09-12-2023,New
+C00686,Customer_686,customer686@example.com,Meerut,Uttar Pradesh,10-12-2023,Premium
+C00134,Customer_134,customer134@example.com,Chennai,Tamil Nadu,13-12-2023,Premium
+C00618,Customer_618,customer618@example.com,Jaipur,Rajasthan,13-12-2023,Premium
+C00796,Customer_796,customer796@example.com,Lucknow,Uttar Pradesh,13-12-2023,New
+C00656,Customer_656,customer656@example.com,Kolkata,West Bengal,15-12-2023,Regular
+C01141,Customer_1141,customer1141@example.com,Ahmedabad,Gujarat,20-12-2023,New
+C00022,Customer_22,customer22@example.com,Lucknow,Uttar Pradesh,21-12-2023,New
+C00499,Customer_499,customer499@example.com,Kolkata,West Bengal,27-12-2023,Regular
+C00097,Customer_97,customer97@example.com,Jaipur,Rajasthan,28-12-2023,Regular
+C00786,Customer_786,customer786@example.com,Delhi,Delhi,28-12-2023,Regular
+C00373,Customer_373,customer373@example.com,Ahmedabad,Gujarat,31-12-2023,Premium
+C00526,Customer_526,customer526@example.com,Kolkata,West Bengal,31-12-2023,Premium
+C00680,Customer_680,customer680@example.com,Mumbai,Maharashtra,01-01-2024,Premium
+C00315,Customer_315,customer315@example.com,Kolkata,West Bengal,02-01-2024,Regular
+C00569,Customer_569,customer569@example.com,Lucknow,Uttar Pradesh,02-01-2024,New
+C01028,Customer_1028,customer1028@example.com,Lucknow,Uttar Pradesh,02-01-2024,Regular
+C00314,Customer_314,customer314@example.com,Pune,Maharashtra,03-01-2024,Premium
+C01178,Customer_1178,customer1178@example.com,Hyderabad,Telangana,03-01-2024,New
+C00011,Customer_11,customer11@example.com,Kolkata,West Bengal,06-01-2024,New
+C00034,Customer_34,customer34@example.com,Meerut,Uttar Pradesh,06-01-2024,New
+C00166,Customer_166,customer166@example.com,Kolkata,West Bengal,06-01-2024,New
+C00932,Customer_932,customer932@example.com,Meerut,Uttar Pradesh,07-01-2024,Premium
+C00522,Customer_522,customer522@example.com,Pune,Maharashtra,08-01-2024,New
+C00634,Customer_634,customer634@example.com,Delhi,Delhi,08-01-2024,New
+C00187,Customer_187,customer187@example.com,Pune,Maharashtra,09-01-2024,Regular
+C00288,Customer_288,customer288@example.com,Delhi,Delhi,09-01-2024,Premium
+C00249,Customer_249,customer249@example.com,Mumbai,Maharashtra,10-01-2024,Regular
+C00385,Customer_385,customer385@example.com,Mumbai,Maharashtra,12-01-2024,Premium
+C00874,Customer_874,customer874@example.com,Noida,Uttar Pradesh,13-01-2024,New
+C00886,Customer_886,customer886@example.com,Pune,Maharashtra,13-01-2024,Premium
+C00317,Customer_317,customer317@example.com,Chennai,Tamil Nadu,15-01-2024,Regular
+C00859,Customer_859,customer859@example.com,Jaipur,Rajasthan,15-01-2024,New
+C00094,Customer_94,customer94@example.com,Mumbai,Maharashtra,17-01-2024,New
+C00379,Customer_379,customer379@example.com,Lucknow,Uttar Pradesh,19-01-2024,Regular
+C00734,Customer_734,customer734@example.com,Jaipur,Rajasthan,20-01-2024,Premium
+C00307,Customer_307,customer307@example.com,Ahmedabad,Gujarat,21-01-2024,New
+C00047,Customer_47,customer47@example.com,Meerut,Uttar Pradesh,23-01-2024,Premium
+C00533,Customer_533,customer533@example.com,Ahmedabad,Gujarat,23-01-2024,Regular
+C01108,Customer_1108,customer1108@example.com,Mumbai,Maharashtra,26-01-2024,Regular
+C00547,Customer_547,customer547@example.com,Meerut,Uttar Pradesh,28-01-2024,Premium
+C00676,Customer_676,customer676@example.com,Delhi,Delhi,28-01-2024,Premium
+C01006,Customer_1006,customer1006@example.com,Chennai,Tamil Nadu,28-01-2024,Regular
+C01192,Customer_1192,customer1192@example.com,Noida,Uttar Pradesh,28-01-2024,Regular
+C00276,Customer_276,customer276@example.com,Ahmedabad,Gujarat,29-01-2024,Premium
+C00739,Customer_739,customer739@example.com,Chennai,Tamil Nadu,30-01-2024,Premium
+C00877,Customer_877,customer877@example.com,Jaipur,Rajasthan,30-01-2024,Premium
+C00887,Customer_887,customer887@example.com,Pune,Maharashtra,30-01-2024,Premium
+C01171,Customer_1171,customer1171@example.com,Chennai,Tamil Nadu,30-01-2024,New
+C00847,Customer_847,customer847@example.com,Jaipur,Rajasthan,31-01-2024,Premium
+C00660,Customer_660,customer660@example.com,Chennai,Tamil Nadu,01-02-2024,Premium
+C00833,Customer_833,customer833@example.com,Kolkata,West Bengal,01-02-2024,Premium
+C00220,Customer_220,customer220@example.com,Delhi,Delhi,02-02-2024,Regular
+C00584,Customer_584,customer584@example.com,Delhi,Delhi,03-02-2024,Premium
+C01187,Customer_1187,customer1187@example.com,Delhi,Delhi,03-02-2024,Premium
+C01067,Customer_1067,customer1067@example.com,Kolkata,West Bengal,04-02-2024,New
+C00978,Customer_978,customer978@example.com,Noida,Uttar Pradesh,05-02-2024,Premium
+C01070,Customer_1070,customer1070@example.com,Kolkata,West Bengal,05-02-2024,Premium
+C00651,Customer_651,customer651@example.com,Ahmedabad,Gujarat,06-02-2024,New
+C01030,Customer_1030,customer1030@example.com,Pune,Maharashtra,08-02-2024,New
+C00471,Customer_471,customer471@example.com,Lucknow,Uttar Pradesh,09-02-2024,Premium
+C00933,Customer_933,customer933@example.com,Meerut,Uttar Pradesh,09-02-2024,Regular
+C00082,Customer_82,customer82@example.com,Pune,Maharashtra,11-02-2024,Premium
+C00670,Customer_670,customer670@example.com,Ahmedabad,Gujarat,12-02-2024,Premium
+C00844,Customer_844,customer844@example.com,Chennai,Tamil Nadu,12-02-2024,Premium
+C00072,Customer_72,customer72@example.com,Hyderabad,Telangana,13-02-2024,Premium
+C00481,Customer_481,customer481@example.com,Mumbai,Maharashtra,13-02-2024,New
+C01038,Customer_1038,customer1038@example.com,Lucknow,Uttar Pradesh,13-02-2024,Premium
+C00881,Customer_881,customer881@example.com,Pune,Maharashtra,14-02-2024,Regular
+C01096,Customer_1096,customer1096@example.com,Pune,Maharashtra,14-02-2024,New
+C00480,Customer_480,customer480@example.com,Noida,Uttar Pradesh,16-02-2024,Premium
+C00626,Customer_626,customer626@example.com,Bengaluru,Karnataka,16-02-2024,Regular
+C00248,Customer_248,customer248@example.com,Hyderabad,Telangana,17-02-2024,New
+C00944,Customer_944,customer944@example.com,Jaipur,Rajasthan,18-02-2024,Regular
+C00792,Customer_792,customer792@example.com,Kolkata,West Bengal,19-02-2024,Regular
+C00124,Customer_124,customer124@example.com,Ahmedabad,Gujarat,20-02-2024,Regular
+C00286,Customer_286,customer286@example.com,Noida,Uttar Pradesh,21-02-2024,Premium
+C00312,Customer_312,customer312@example.com,Mumbai,Maharashtra,21-02-2024,unknown
+C00740,Customer_740,customer740@example.com,Bengaluru,Karnataka,21-02-2024,New
+C01145,Customer_1145,customer1145@example.com,Noida,Uttar Pradesh,21-02-2024,Regular
+C00366,Customer_366,customer366@example.com,Lucknow,Uttar Pradesh,23-02-2024,New
+C00486,Customer_486,customer486@example.com,Hyderabad,Telangana,23-02-2024,Regular
+C00232,Customer_232,customer232@example.com,Lucknow,Uttar Pradesh,24-02-2024,New
+C00839,Customer_839,customer839@example.com,Mumbai,Maharashtra,24-02-2024,New
+C01035,Customer_1035,customer1035@example.com,Hyderabad,Telangana,24-02-2024,Premium
+C00687,Customer_687,customer687@example.com,Chennai,Tamil Nadu,25-02-2024,Regular
+C01112,Customer_1112,customer1112@example.com,Delhi,Delhi,27-02-2024,Premium
+C01125,Customer_1125,customer1125@example.com,Mumbai,Maharashtra,28-02-2024,Premium
+C01138,Customer_1138,customer1138@example.com,Bengaluru,Karnataka,29-02-2024,New
+C00250,Customer_250,customer250@example.com,Noida,Uttar Pradesh,01-03-2024,Regular
+C00477,Customer_477,customer477@example.com,Jaipur,Rajasthan,03-03-2024,Regular
+C00497,Customer_497,customer497@example.com,Bengaluru,Karnataka,07-03-2024,Regular
+C00748,Customer_748,customer748@example.com,Pune,Maharashtra,07-03-2024,New
+C00119,Customer_119,customer119@example.com,Jaipur,Rajasthan,08-03-2024,New
+C00722,Customer_722,customer722@example.com,Noida,Uttar Pradesh,08-03-2024,Premium
+C00550,Customer_550,customer550@example.com,Delhi,Delhi,09-03-2024,Premium
+C00962,Customer_962,customer962@example.com,Ahmedabad,Gujarat,10-03-2024,New
+C00177,Customer_177,customer177@example.com,Hyderabad,Telangana,11-03-2024,New
+C00070,Customer_70,customer70@example.com,Pune,Maharashtra,12-03-2024,New
+C01159,Customer_1159,customer1159@example.com,Mumbai,Maharashtra,12-03-2024,New
+C00041,Customer_41,customer41@example.com,Noida,Uttar Pradesh,13-03-2024,Premium
+C00378,Customer_378,customer378@example.com,Kolkata,West Bengal,13-03-2024,Premium
+C00996,Customer_996,customer996@example.com,Kolkata,West Bengal,13-03-2024,New
+C00002,Customer_2,customer2@example.com,Jaipur,Rajasthan,14-03-2024,Regular
+C00149,Customer_149,customer149@example.com,Meerut,Uttar Pradesh,14-03-2024,Premium
+C00709,Customer_709,customer709@example.com,Jaipur,Rajasthan,14-03-2024,Premium
+C00610,Customer_610,customer610@example.com,Ahmedabad,Gujarat,16-03-2024,Regular
+C01039,Customer_1039,customer1039@example.com,Chennai,Tamil Nadu,16-03-2024,Premium
+C00400,Customer_400,customer400@example.com,Hyderabad,Telangana,18-03-2024,Premium
+C00015,Customer_15,customer15@example.com,Kolkata,West Bengal,19-03-2024,New
+C01073,Customer_1073,customer1073@example.com,Pune,Maharashtra,19-03-2024,Premium
+C00093,Customer_93,customer93@example.com,Chennai,Tamil Nadu,22-03-2024,Regular
+C00546,Customer_546,customer546@example.com,Kolkata,West Bengal,24-03-2024,Regular
+C00592,Customer_592,customer592@example.com,Lucknow,Uttar Pradesh,24-03-2024,New
+C01191,Customer_1191,customer1191@example.com,Bengaluru,Karnataka,24-03-2024,New
+C00107,Customer_107,customer107@example.com,Ahmedabad,Gujarat,25-03-2024,Regular
+C00945,Customer_945,customer945@example.com,Delhi,Delhi,25-03-2024,New
+C01020,Customer_1020,customer1020@example.com,Noida,Uttar Pradesh,25-03-2024,Regular
+C00010,Customer_10,customer10@example.com,Meerut,Uttar Pradesh,26-03-2024,Regular
+C00253,Customer_253,customer253@example.com,Hyderabad,Telangana,29-03-2024,Premium
+C00684,Customer_684,customer684@example.com,Hyderabad,Telangana,29-03-2024,Regular
+C00396,Customer_396,customer396@example.com,Mumbai,Maharashtra,30-03-2024,Regular
+C00783,Customer_783,customer783@example.com,Kolkata,West Bengal,30-03-2024,New
+C00111,Customer_111,customer111@example.com,Mumbai,Maharashtra,31-03-2024,Premium
+C00729,Customer_729,customer729@example.com,Noida,Uttar Pradesh,31-03-2024,New
+C01090,Customer_1090,customer1090@example.com,Jaipur,Rajasthan,01-04-2024,Premium
+C00057,Customer_57,customer57@example.com,Kolkata,West Bengal,03-04-2024,Regular
+C00399,Customer_399,customer399@example.com,Noida,Uttar Pradesh,03-04-2024,Regular
+C00458,Customer_458,customer458@example.com,Jaipur,Rajasthan,03-04-2024,Regular
+C01002,Customer_1002,customer1002@example.com,Pune,Maharashtra,03-04-2024,Premium
+C00760,Customer_760,customer760@example.com,Chennai,Tamil Nadu,05-04-2024,Regular
+C00088,Customer_88,customer88@example.com,Lucknow,Uttar Pradesh,06-04-2024,New
+C01010,Customer_1010,customer1010@example.com,Lucknow,Uttar Pradesh,06-04-2024,Premium
+C01137,Customer_1137,customer1137@example.com,Hyderabad,Telangana,06-04-2024,Premium
+C00306,Customer_306,customer306@example.com,Meerut,Uttar Pradesh,07-04-2024,New
+C00624,Customer_624,customer624@example.com,Meerut,Uttar Pradesh,09-04-2024,Regular
+C01177,Customer_1177,customer1177@example.com,Lucknow,Uttar Pradesh,09-04-2024,Regular
+C00355,Customer_355,customer355@example.com,Chennai,Tamil Nadu,10-04-2024,New
+C00977,Customer_977,customer977@example.com,Delhi,Delhi,10-04-2024,Premium
+C00027,Customer_27,customer27@example.com,Pune,Maharashtra,11-04-2024,New
+C00237,Customer_237,customer237@example.com,Chennai,Tamil Nadu,12-04-2024,Regular
+C00884,Customer_884,customer884@example.com,Kolkata,West Bengal,12-04-2024,Premium
+C00901,Customer_901,customer901@example.com,Delhi,Delhi,13-04-2024,Regular
+C00984,Customer_984,customer984@example.com,Pune,Maharashtra,13-04-2024,Premium
+C00035,Customer_35,customer35@example.com,Delhi,Delhi,14-04-2024,Premium
+C00551,Customer_551,customer551@example.com,Chennai,Tamil Nadu,14-04-2024,Regular
+C00856,Customer_856,customer856@example.com,Pune,Maharashtra,14-04-2024,New
+C00062,Customer_62,customer62@example.com,Jaipur,Rajasthan,16-04-2024,New
+C01013,Customer_1013,customer1013@example.com,Delhi,Delhi,17-04-2024,Premium
+C00145,Customer_145,customer145@example.com,Kolkata,West Bengal,18-04-2024,Regular
+C00472,Customer_472,customer472@example.com,Meerut,Uttar Pradesh,19-04-2024,Premium
+C00487,Customer_487,customer487@example.com,Chennai,Tamil Nadu,19-04-2024,Regular
+C00038,Customer_38,customer38@example.com,Lucknow,Uttar Pradesh,20-04-2024,New
+C00710,Customer_710,customer710@example.com,Meerut,Uttar Pradesh,21-04-2024,Premium
+C00311,Customer_311,customer311@example.com,Chennai,Tamil Nadu,22-04-2024,Regular
+C00601,Customer_601,customer601@example.com,Meerut,Uttar Pradesh,22-04-2024,Premium
+C00384,Customer_384,customer384@example.com,Jaipur,Rajasthan,24-04-2024,New
+C00754,Customer_754,customer754@example.com,Meerut,Uttar Pradesh,24-04-2024,Regular
+C00322,Customer_322,customer322@example.com,Meerut,Uttar Pradesh,25-04-2024,Premium
+C01089,Customer_1089,customer1089@example.com,Mumbai,Maharashtra,25-04-2024,New
+C00904,Customer_904,customer904@example.com,Delhi,Delhi,26-04-2024,New
+C00138,Customer_138,customer138@example.com,Chennai,Tamil Nadu,27-04-2024,Regular
+C00573,Customer_573,customer573@example.com,Hyderabad,Telangana,27-04-2024,New
+C00966,Customer_966,customer966@example.com,Mumbai,Maharashtra,27-04-2024,Regular
+C00141,Customer_141,customer141@example.com,Hyderabad,Telangana,01-05-2024,Premium
+C00222,Customer_222,customer222@example.com,Mumbai,Maharashtra,03-05-2024,New
+C00622,Customer_622,customer622@example.com,Noida,Uttar Pradesh,04-05-2024,Premium
+C00746,Customer_746,customer746@example.com,Hyderabad,Telangana,04-05-2024,Regular
+C01078,Customer_1078,customer1078@example.com,Lucknow,Uttar Pradesh,04-05-2024,Premium
+C00142,Customer_142,customer142@example.com,Lucknow,Uttar Pradesh,05-05-2024,Regular
+C00558,Customer_558,customer558@example.com,Bengaluru,Karnataka,05-05-2024,New
+C00959,Customer_959,customer959@example.com,Hyderabad,Telangana,05-05-2024,Premium
+C01149,Customer_1149,customer1149@example.com,Bengaluru,Karnataka,06-05-2024,Premium
+C00359,Customer_359,customer359@example.com,Kolkata,West Bengal,07-05-2024,Premium
+C00126,Customer_126,customer126@example.com,Bengaluru,Karnataka,08-05-2024,Regular
+C00560,Customer_560,customer560@example.com,Lucknow,Uttar Pradesh,08-05-2024,Premium
+C00509,Customer_509,customer509@example.com,Pune,Maharashtra,09-05-2024,Premium
+C00907,Customer_907,customer907@example.com,Lucknow,Uttar Pradesh,10-05-2024,Premium
+C00678,Customer_678,customer678@example.com,Bengaluru,Karnataka,11-05-2024,Regular
+C00581,Customer_581,customer581@example.com,Kolkata,West Bengal,13-05-2024,Regular
+C00203,Customer_203,customer203@example.com,Chennai,Tamil Nadu,15-05-2024,New
+C01127,Customer_1127,customer1127@example.com,Bengaluru,Karnataka,15-05-2024,New
+C00090,Customer_90,customer90@example.com,Meerut,Uttar Pradesh,16-05-2024,Regular
+C00504,Customer_504,customer504@example.com,Meerut,Uttar Pradesh,18-05-2024,Premium
+C00278,Customer_278,customer278@example.com,Noida,Uttar Pradesh,19-05-2024,Premium
+C00438,Customer_438,customer438@example.com,Lucknow,Uttar Pradesh,19-05-2024,Premium
+C00576,Customer_576,customer576@example.com,Pune,Maharashtra,19-05-2024,Premium
+C01175,Customer_1175,customer1175@example.com,Bengaluru,Karnataka,19-05-2024,Regular
+C00210,Customer_210,customer210@example.com,Hyderabad,Telangana,21-05-2024,Regular
+C00809,Customer_809,customer809@example.com,Ahmedabad,Gujarat,22-05-2024,Premium
+C00470,Customer_470,customer470@example.com,Chennai,Tamil Nadu,23-05-2024,Regular
+C00745,Customer_745,customer745@example.com,Mumbai,Maharashtra,23-05-2024,Premium
+C01033,Customer_1033,customer1033@example.com,Jaipur,Rajasthan,23-05-2024,Regular
+C00500,Customer_500,customer500@example.com,Noida,Uttar Pradesh,27-05-2024,New
+C00721,Customer_721,customer721@example.com,Ahmedabad,Gujarat,27-05-2024,Regular
+C00304,Customer_304,customer304@example.com,Hyderabad,Telangana,29-05-2024,Regular
+C00648,Customer_648,customer648@example.com,Noida,Uttar Pradesh,29-05-2024,Premium
+C00840,Customer_840,customer840@example.com,Noida,Uttar Pradesh,29-05-2024,New
+C00172,Customer_172,customer172@example.com,Jaipur,Rajasthan,30-05-2024,Premium
+C00730,Customer_730,customer730@example.com,Hyderabad,Telangana,31-05-2024,New
+C01132,Customer_1132,customer1132@example.com,Delhi,Delhi,31-05-2024,Regular
+C00860,Customer_860,customer860@example.com,Pune,Maharashtra,01-06-2024,Premium
+C00958,Customer_958,customer958@example.com,Hyderabad,Telangana,01-06-2024,Regular
+C00183,Customer_183,customer183@example.com,Mumbai,Maharashtra,02-06-2024,New
+C00148,Customer_148,customer148@example.com,Kolkata,West Bengal,04-06-2024,New
+C00505,Customer_505,customer505@example.com,Lucknow,Uttar Pradesh,04-06-2024,Regular
+C00843,Customer_843,customer843@example.com,Pune,Maharashtra,04-06-2024,Premium
+C00356,Customer_356,customer356@example.com,Lucknow,Uttar Pradesh,06-06-2024,Regular
+C00900,Customer_900,customer900@example.com,Chennai,Tamil Nadu,06-06-2024,New
+C00289,Customer_289,customer289@example.com,Noida,Uttar Pradesh,07-06-2024,Regular
+C00537,Customer_537,customer537@example.com,Ahmedabad,Gujarat,09-06-2024,Premium
+C00696,Customer_696,customer696@example.com,Hyderabad,Telangana,13-06-2024,Regular
+C00960,Customer_960,customer960@example.com,Chennai,Tamil Nadu,13-06-2024,Regular
+C00244,Customer_244,customer244@example.com,Pune,Maharashtra,14-06-2024,Regular
+C00951,Customer_951,customer951@example.com,Kolkata,West Bengal,14-06-2024,New
+C00582,Customer_582,customer582@example.com,Meerut,Uttar Pradesh,15-06-2024,unknown
+C00979,Customer_979,customer979@example.com,Kolkata,West Bengal,15-06-2024,Premium
+C01024,Customer_1024,customer1024@example.com,Chennai,Tamil Nadu,15-06-2024,Premium
+C00328,Customer_328,customer328@example.com,Kolkata,West Bengal,16-06-2024,New
+C01155,Customer_1155,customer1155@example.com,Hyderabad,Telangana,17-06-2024,New
+C00324,Customer_324,customer324@example.com,Chennai,Tamil Nadu,19-06-2024,Premium
+C00303,Customer_303,customer303@example.com,Ahmedabad,Gujarat,20-06-2024,New
+C00818,Customer_818,customer818@example.com,Pune,Maharashtra,20-06-2024,New
+C00961,Customer_961,customer961@example.com,Pune,Maharashtra,20-06-2024,New
+C01168,Customer_1168,customer1168@example.com,Kolkata,West Bengal,22-06-2024,Premium
+C00570,Customer_570,customer570@example.com,Lucknow,Uttar Pradesh,23-06-2024,Premium
+C00690,Customer_690,customer690@example.com,Kolkata,West Bengal,24-06-2024,Regular
+C00924,Customer_924,customer924@example.com,Pune,Maharashtra,26-06-2024,New
+C01059,Customer_1059,customer1059@example.com,Noida,Uttar Pradesh,26-06-2024,New
+C01077,Customer_1077,customer1077@example.com,Meerut,Uttar Pradesh,28-06-2024,Premium
+C00496,Customer_496,customer496@example.com,Pune,Maharashtra,03-07-2024,New
+C00381,Customer_381,customer381@example.com,Bengaluru,Karnataka,06-07-2024,Premium
+C00920,Customer_920,customer920@example.com,Bengaluru,Karnataka,06-07-2024,New
+C01126,Customer_1126,customer1126@example.com,Kolkata,West Bengal,06-07-2024,Premium
+C00066,Customer_66,customer66@example.com,Kolkata,West Bengal,07-07-2024,Regular
+C00611,Customer_611,customer611@example.com,Jaipur,Rajasthan,07-07-2024,New
+C00832,Customer_832,customer832@example.com,Bengaluru,Karnataka,07-07-2024,Regular
+C00017,Customer_17,customer17@example.com,Mumbai,Maharashtra,08-07-2024,Regular
+C00154,Customer_154,customer154@example.com,Hyderabad,Telangana,08-07-2024,New
+C00165,Customer_165,customer165@example.com,Mumbai,Maharashtra,08-07-2024,Premium
+C00969,Customer_969,customer969@example.com,Pune,Maharashtra,08-07-2024,New
+C00228,Customer_228,customer228@example.com,Jaipur,Rajasthan,09-07-2024,New
+C00542,Customer_542,customer542@example.com,Noida,Uttar Pradesh,09-07-2024,New
+C00629,Customer_629,customer629@example.com,Bengaluru,Karnataka,09-07-2024,Premium
+C00079,Customer_79,customer79@example.com,Mumbai,Maharashtra,11-07-2024,New
+C00067,Customer_67,customer67@example.com,Mumbai,Maharashtra,13-07-2024,New
+C00706,Customer_706,customer706@example.com,Delhi,Delhi,15-07-2024,Premium
+C01031,Customer_1031,customer1031@example.com,Meerut,Uttar Pradesh,15-07-2024,Regular
+C00717,Customer_717,customer717@example.com,Bengaluru,Karnataka,16-07-2024,Regular
+C00353,Customer_353,customer353@example.com,Mumbai,Maharashtra,18-07-2024,Regular
+C00063,Customer_63,customer63@example.com,Meerut,Uttar Pradesh,19-07-2024,New
+C00490,Customer_490,customer490@example.com,Pune,Maharashtra,19-07-2024,Regular
+C00836,Customer_836,customer836@example.com,Ahmedabad,Gujarat,20-07-2024,New
+C00058,Customer_58,customer58@example.com,Kolkata,West Bengal,22-07-2024,Premium
+C00772,Customer_772,customer772@example.com,Mumbai,Maharashtra,23-07-2024,Premium
+C00864,Customer_864,customer864@example.com,Noida,Uttar Pradesh,23-07-2024,New
+C00144,Customer_144,customer144@example.com,Mumbai,Maharashtra,25-07-2024,Regular
+C00285,Customer_285,customer285@example.com,Jaipur,Rajasthan,25-07-2024,Regular
+C00354,Customer_354,customer354@example.com,Delhi,Delhi,26-07-2024,Regular
+C00461,Customer_461,customer461@example.com,Meerut,Uttar Pradesh,26-07-2024,Regular
+C00489,Customer_489,customer489@example.com,Mumbai,Maharashtra,26-07-2024,Premium
+C00672,Customer_672,customer672@example.com,Mumbai,Maharashtra,28-07-2024,Premium
+C00465,Customer_465,customer465@example.com,Chennai,Tamil Nadu,01-08-2024,New
+C00114,Customer_114,customer114@example.com,Ahmedabad,Gujarat,02-08-2024,Regular
+C00880,Customer_880,customer880@example.com,Kolkata,West Bengal,03-08-2024,Premium
+C00133,Customer_133,customer133@example.com,Noida,Uttar Pradesh,04-08-2024,New
+C00212,Customer_212,customer212@example.com,Ahmedabad,Gujarat,04-08-2024,New
+C00121,Customer_121,customer121@example.com,Mumbai,Maharashtra,07-08-2024,Premium
+C00814,Customer_814,customer814@example.com,Kolkata,West Bengal,07-08-2024,New
+C00929,Customer_929,customer929@example.com,Pune,Maharashtra,07-08-2024,Premium
+C01095,Customer_1095,customer1095@example.com,Chennai,Tamil Nadu,08-08-2024,New
+C00559,Customer_559,customer559@example.com,Noida,Uttar Pradesh,09-08-2024,Regular
+C00130,Customer_130,customer130@example.com,Bengaluru,Karnataka,10-08-2024,New
+C00578,Customer_578,customer578@example.com,Hyderabad,Telangana,10-08-2024,Premium
+C00393,Customer_393,customer393@example.com,Chennai,Tamil Nadu,11-08-2024,Regular
+C00483,Customer_483,customer483@example.com,Noida,Uttar Pradesh,11-08-2024,New
+C00135,Customer_135,customer135@example.com,Jaipur,Rajasthan,13-08-2024,New
+C00349,Customer_349,customer349@example.com,Lucknow,Uttar Pradesh,13-08-2024,Regular
+C00659,Customer_659,customer659@example.com,Unknown,Uttar Pradesh,13-08-2024,Regular
+C00698,Customer_698,customer698@example.com,Bengaluru,Karnataka,13-08-2024,Regular
+C00773,Customer_773,customer773@example.com,Bengaluru,Karnataka,13-08-2024,Regular
+C00274,Customer_274,customer274@example.com,Chennai,Tamil Nadu,14-08-2024,Premium
+C00344,Customer_344,customer344@example.com,Pune,Maharashtra,16-08-2024,Regular
+C00804,Customer_804,customer804@example.com,Mumbai,Maharashtra,16-08-2024,New
+C00260,Customer_260,customer260@example.com,Chennai,Tamil Nadu,17-08-2024,Regular
+C00822,Customer_822,customer822@example.com,Chennai,Tamil Nadu,17-08-2024,New
+C00675,Customer_675,customer675@example.com,Lucknow,Uttar Pradesh,18-08-2024,Premium
+C00827,Customer_827,customer827@example.com,Delhi,Delhi,18-08-2024,Premium
+C00234,Customer_234,customer234@example.com,Mumbai,Maharashtra,19-08-2024,Regular
+C00594,Customer_594,customer594@example.com,Mumbai,Maharashtra,21-08-2024,Premium
+C00197,Customer_197,customer197@example.com,Pune,Maharashtra,22-08-2024,Regular
+C00360,Customer_360,customer360@example.com,Bengaluru,Karnataka,22-08-2024,Regular
+C01012,Customer_1012,customer1012@example.com,Jaipur,Rajasthan,22-08-2024,New
+C00524,Customer_524,customer524@example.com,Bengaluru,Karnataka,23-08-2024,New
+C00790,Customer_790,customer790@example.com,Mumbai,Maharashtra,23-08-2024,Regular
+C00882,Customer_882,customer882@example.com,Delhi,Delhi,24-08-2024,Premium
+C00247,Customer_247,customer247@example.com,Ahmedabad,Gujarat,26-08-2024,New
+C00784,Customer_784,customer784@example.com,Noida,Uttar Pradesh,26-08-2024,Regular
+C00425,Customer_425,customer425@example.com,Ahmedabad,Gujarat,28-08-2024,Regular
+C00245,Customer_245,customer245@example.com,Ahmedabad,Gujarat,29-08-2024,Regular
+C00879,Customer_879,customer879@example.com,Pune,Maharashtra,31-08-2024,Premium
+C00976,Customer_976,customer976@example.com,Meerut,Uttar Pradesh,31-08-2024,Premium
+C00478,Customer_478,customer478@example.com,Ahmedabad,Gujarat,02-09-2024,New
+C00831,Customer_831,customer831@example.com,Jaipur,Rajasthan,02-09-2024,New
+C01062,Customer_1062,customer1062@example.com,Kolkata,West Bengal,02-09-2024,Regular
+C01072,Customer_1072,customer1072@example.com,Noida,Uttar Pradesh,02-09-2024,Regular
+C00448,Customer_448,customer448@example.com,Lucknow,Uttar Pradesh,03-09-2024,New
+C00336,Customer_336,customer336@example.com,Noida,Uttar Pradesh,06-09-2024,Regular
+C00351,Customer_351,customer351@example.com,Kolkata,West Bengal,08-09-2024,New
+C00450,Customer_450,customer450@example.com,Delhi,Delhi,08-09-2024,Regular
+C00923,Customer_923,customer923@example.com,Lucknow,Uttar Pradesh,08-09-2024,Premium
+C00777,Customer_777,customer777@example.com,Kolkata,West Bengal,11-09-2024,New
+C01113,Customer_1113,customer1113@example.com,Pune,Maharashtra,11-09-2024,Regular
+C00600,Customer_600,customer600@example.com,Ahmedabad,Gujarat,12-09-2024,New
+C00770,Customer_770,customer770@example.com,Lucknow,Uttar Pradesh,12-09-2024,Premium
+C00645,Customer_645,customer645@example.com,Mumbai,Maharashtra,13-09-2024,New
+C00819,Customer_819,customer819@example.com,Mumbai,Maharashtra,13-09-2024,Regular
+C00991,Customer_991,customer991@example.com,Jaipur,Rajasthan,14-09-2024,New
+C01064,Customer_1064,customer1064@example.com,Hyderabad,Telangana,17-09-2024,Regular
+C00498,Customer_498,customer498@example.com,Kolkata,West Bengal,18-09-2024,Premium
+C00120,Customer_120,customer120@example.com,Hyderabad,Telangana,19-09-2024,Premium
+C00096,Customer_96,customer96@example.com,Lucknow,Uttar Pradesh,22-09-2024,Regular
+C00440,Customer_440,customer440@example.com,Kolkata,West Bengal,22-09-2024,Regular
+C00586,Customer_586,customer586@example.com,Jaipur,Rajasthan,22-09-2024,New
+C00020,Customer_20,customer20@example.com,Hyderabad,Telangana,23-09-2024,Regular
+C00329,Customer_329,customer329@example.com,Ahmedabad,Gujarat,24-09-2024,New
+C01005,Customer_1005,customer1005@example.com,Ahmedabad,Gujarat,24-09-2024,New
+C01079,Customer_1079,customer1079@example.com,Chennai,Tamil Nadu,24-09-2024,New
+C00229,Customer_229,customer229@example.com,Mumbai,Maharashtra,25-09-2024,New
+C00598,Customer_598,customer598@example.com,Kolkata,West Bengal,25-09-2024,New
+C00065,Customer_65,customer65@example.com,Kolkata,West Bengal,26-09-2024,New
+C00479,Customer_479,customer479@example.com,Pune,Maharashtra,26-09-2024,Regular
+C00685,Customer_685,customer685@example.com,Noida,Uttar Pradesh,26-09-2024,Premium
+C00460,Customer_460,customer460@example.com,Unknown,Telangana,28-09-2024,New
+C00391,Customer_391,customer391@example.com,Meerut,Uttar Pradesh,29-09-2024,New
+C00564,Customer_564,customer564@example.com,Meerut,Uttar Pradesh,29-09-2024,Premium
+C00308,Customer_308,customer308@example.com,Lucknow,Uttar Pradesh,01-10-2024,Regular
+C00997,Customer_997,customer997@example.com,Hyderabad,Telangana,01-10-2024,Premium
+C00534,Customer_534,customer534@example.com,Noida,Uttar Pradesh,02-10-2024,Regular
+C00300,Customer_300,customer300@example.com,Jaipur,Rajasthan,04-10-2024,Regular
+C00013,Customer_13,customer13@example.com,Ahmedabad,Gujarat,05-10-2024,New
+C01092,Customer_1092,customer1092@example.com,Jaipur,Rajasthan,06-10-2024,Regular
+C00492,Customer_492,customer492@example.com,Kolkata,West Bengal,09-10-2024,New
+C01036,Customer_1036,customer1036@example.com,Bengaluru,Karnataka,09-10-2024,New
+C00122,Customer_122,customer122@example.com,Mumbai,Maharashtra,11-10-2024,New
+C00467,Customer_467,customer467@example.com,Hyderabad,Telangana,11-10-2024,Regular
+C00565,Customer_565,customer565@example.com,Kolkata,West Bengal,11-10-2024,New
+C00412,Customer_412,customer412@example.com,Mumbai,Maharashtra,12-10-2024,New
+C00251,Customer_251,customer251@example.com,Mumbai,Maharashtra,13-10-2024,Regular
+C00326,Customer_326,customer326@example.com,Chennai,Tamil Nadu,14-10-2024,New
+C00493,Customer_493,customer493@example.com,Jaipur,Rajasthan,14-10-2024,Premium
+C00719,Customer_719,customer719@example.com,Chennai,Tamil Nadu,14-10-2024,Premium
+C00906,Customer_906,customer906@example.com,Bengaluru,Karnataka,14-10-2024,Premium
+C01129,Customer_1129,customer1129@example.com,Ahmedabad,Gujarat,14-10-2024,New
+C01162,Customer_1162,customer1162@example.com,Pune,Maharashtra,14-10-2024,Regular
+C00699,Customer_699,customer699@example.com,Jaipur,Rajasthan,15-10-2024,Premium
+C01190,Customer_1190,customer1190@example.com,Noida,Uttar Pradesh,15-10-2024,Premium
+C00612,Customer_612,customer612@example.com,Noida,Uttar Pradesh,16-10-2024,Regular
+C01043,Customer_1043,customer1043@example.com,Mumbai,Maharashtra,17-10-2024,New
+C00421,Customer_421,customer421@example.com,Hyderabad,Telangana,18-10-2024,Regular
+C01198,Customer_1198,customer1198@example.com,Chennai,Tamil Nadu,18-10-2024,Regular
+C00365,Customer_365,customer365@example.com,Chennai,Tamil Nadu,19-10-2024,Regular
+C00158,Customer_158,customer158@example.com,Bengaluru,Karnataka,21-10-2024,New
+C01011,Customer_1011,customer1011@example.com,Hyderabad,Telangana,21-10-2024,Premium
+C01025,Customer_1025,customer1025@example.com,Ahmedabad,Gujarat,21-10-2024,New
+C00078,Customer_78,customer78@example.com,Chennai,Tamil Nadu,23-10-2024,Premium
+C00186,Customer_186,customer186@example.com,Pune,Maharashtra,23-10-2024,Regular
+C00223,Customer_223,customer223@example.com,Kolkata,West Bengal,24-10-2024,New
+C01044,Customer_1044,customer1044@example.com,Lucknow,Uttar Pradesh,24-10-2024,Premium
+C00824,Customer_824,customer824@example.com,Pune,Maharashtra,25-10-2024,Regular
+C01121,Customer_1121,customer1121@example.com,Bengaluru,Karnataka,25-10-2024,Regular
+C00054,Customer_54,customer54@example.com,Ahmedabad,Gujarat,26-10-2024,New
+C00081,Customer_81,customer81@example.com,Noida,Uttar Pradesh,26-10-2024,Regular
+C00411,Customer_411,customer411@example.com,Delhi,Delhi,27-10-2024,New
+C01042,Customer_1042,customer1042@example.com,Hyderabad,Telangana,29-10-2024,Premium
+C01051,Customer_1051,customer1051@example.com,Meerut,Uttar Pradesh,29-10-2024,New
+C00061,Customer_61,customer61@example.com,Chennai,Tamil Nadu,30-10-2024,Premium
+C00040,Customer_40,customer40@example.com,Kolkata,West Bengal,31-10-2024,Premium
+C00566,Customer_566,customer566@example.com,Pune,Maharashtra,01-11-2024,Premium
+C00368,Customer_368,customer368@example.com,Bengaluru,Karnataka,02-11-2024,Premium
+C00653,Customer_653,customer653@example.com,Jaipur,Rajasthan,02-11-2024,Premium
+C00156,Customer_156,customer156@example.com,Jaipur,Rajasthan,03-11-2024,New
+C01140,Customer_1140,customer1140@example.com,Pune,Maharashtra,03-11-2024,New
+C00712,Customer_712,customer712@example.com,Jaipur,Rajasthan,05-11-2024,Regular
+C01056,Customer_1056,customer1056@example.com,Hyderabad,Telangana,05-11-2024,Regular
+C00637,Customer_637,customer637@example.com,Noida,Uttar Pradesh,06-11-2024,New
+C00208,Customer_208,customer208@example.com,Delhi,Delhi,08-11-2024,Regular
+C00649,Customer_649,customer649@example.com,Hyderabad,Telangana,08-11-2024,Regular
+C00834,Customer_834,customer834@example.com,Ahmedabad,Gujarat,08-11-2024,New
+C01017,Customer_1017,customer1017@example.com,Mumbai,Maharashtra,09-11-2024,Regular
+C00275,Customer_275,customer275@example.com,Kolkata,West Bengal,11-11-2024,Premium
+C00049,Customer_49,customer49@example.com,Bengaluru,Karnataka,13-11-2024,Premium
+C00848,Customer_848,customer848@example.com,Mumbai,Maharashtra,13-11-2024,New
+C00030,Customer_30,customer30@example.com,Lucknow,Uttar Pradesh,14-11-2024,New
+C00755,Customer_755,customer755@example.com,Meerut,Uttar Pradesh,14-11-2024,Regular
+C00890,Customer_890,customer890@example.com,Hyderabad,Telangana,15-11-2024,Premium
+C00318,Customer_318,customer318@example.com,Bengaluru,Karnataka,16-11-2024,Regular
+C01068,Customer_1068,customer1068@example.com,Chennai,Tamil Nadu,16-11-2024,New
+C00394,Customer_394,customer394@example.com,Delhi,Delhi,17-11-2024,Regular
+C01128,Customer_1128,customer1128@example.com,Hyderabad,Telangana,17-11-2024,Premium
+C00531,Customer_531,customer531@example.com,Ahmedabad,Gujarat,18-11-2024,New
+C00807,Customer_807,customer807@example.com,Lucknow,Uttar Pradesh,24-11-2024,Regular
+C00211,Customer_211,customer211@example.com,Noida,Uttar Pradesh,25-11-2024,Regular
+C00333,Customer_333,customer333@example.com,Jaipur,Rajasthan,25-11-2024,Regular
+C00092,Customer_92,customer92@example.com,Chennai,Tamil Nadu,27-11-2024,New
+C00004,Customer_4,customer4@example.com,Mumbai,Maharashtra,28-11-2024,New
+C00433,Customer_433,customer433@example.com,Meerut,Uttar Pradesh,29-11-2024,New
+C00736,Customer_736,customer736@example.com,Meerut,Uttar Pradesh,29-11-2024,Premium
+C00102,Customer_102,customer102@example.com,Chennai,Tamil Nadu,30-11-2024,New
+C00466,Customer_466,customer466@example.com,Kolkata,West Bengal,30-11-2024,New
+C00043,Customer_43,customer43@example.com,Jaipur,Rajasthan,01-12-2024,Regular
+C00674,Customer_674,customer674@example.com,Meerut,Uttar Pradesh,01-12-2024,New
+C01060,Customer_1060,customer1060@example.com,Kolkata,West Bengal,02-12-2024,Regular
+C00491,Customer_491,customer491@example.com,Jaipur,Rajasthan,03-12-2024,Regular
+C00597,Customer_597,customer597@example.com,Bengaluru,Karnataka,04-12-2024,Premium
+C00055,Customer_55,customer55@example.com,Chennai,Tamil Nadu,06-12-2024,Premium
+C00532,Customer_532,customer532@example.com,Mumbai,Maharashtra,06-12-2024,Premium
+C00800,Customer_800,customer800@example.com,Meerut,Uttar Pradesh,09-12-2024,Premium
+C00446,Customer_446,customer446@example.com,Mumbai,Maharashtra,10-12-2024,Premium
+C00453,Customer_453,customer453@example.com,Chennai,Tamil Nadu,10-12-2024,New
+C00947,Customer_947,customer947@example.com,Meerut,Uttar Pradesh,11-12-2024,Premium
+C00761,Customer_761,customer761@example.com,Meerut,Uttar Pradesh,12-12-2024,Regular
+C00638,Customer_638,customer638@example.com,Ahmedabad,Gujarat,14-12-2024,New
+C00215,Customer_215,customer215@example.com,Delhi,Delhi,16-12-2024,Regular
+C00106,Customer_106,customer106@example.com,Hyderabad,Telangana,17-12-2024,Premium
+C00387,Customer_387,customer387@example.com,Delhi,Delhi,18-12-2024,Premium
+C00666,Customer_666,customer666@example.com,Chennai,Tamil Nadu,18-12-2024,Premium
+C00118,Customer_118,customer118@example.com,Chennai,Tamil Nadu,20-12-2024,Regular
+C00875,Customer_875,customer875@example.com,Ahmedabad,Gujarat,20-12-2024,New
+C01032,Customer_1032,customer1032@example.com,Mumbai,Maharashtra,20-12-2024,Regular
+C00604,Customer_604,customer604@example.com,Kolkata,West Bengal,21-12-2024,Premium
+C00087,Customer_87,customer87@example.com,Ahmedabad,Gujarat,23-12-2024,New
+C00338,Customer_338,customer338@example.com,Jaipur,Rajasthan,26-12-2024,New
+C00799,Customer_799,customer799@example.com,Jaipur,Rajasthan,26-12-2024,New
+C00835,Customer_835,customer835@example.com,Kolkata,West Bengal,26-12-2024,Premium
+C00159,Customer_159,customer159@example.com,Lucknow,Uttar Pradesh,27-12-2024,Regular
+C01009,Customer_1009,customer1009@example.com,Pune,Maharashtra,27-12-2024,Premium
+C01134,Customer_1134,customer1134@example.com,Lucknow,Uttar Pradesh,28-12-2024,Premium
+C00380,Customer_380,customer380@example.com,Mumbai,Maharashtra,30-12-2024,Premium
+C00862,Customer_862,customer862@example.com,Jaipur,Rajasthan,01-01-2025,Premium
+C00609,Customer_609,customer609@example.com,Kolkata,West Bengal,02-01-2025,New
+C00616,Customer_616,customer616@example.com,Ahmedabad,Gujarat,03-01-2025,New
+C00857,Customer_857,customer857@example.com,Meerut,Uttar Pradesh,03-01-2025,Premium
+C00331,Customer_331,customer331@example.com,Bengaluru,Karnataka,04-01-2025,Premium
+C00443,Customer_443,customer443@example.com,Ahmedabad,Gujarat,04-01-2025,Premium
+C01200,Customer_1200,customer1200@example.com,Hyderabad,Telangana,04-01-2025,Premium
+C00930,Customer_930,customer930@example.com,Kolkata,West Bengal,05-01-2025,Premium
+C00501,Customer_501,customer501@example.com,Ahmedabad,Gujarat,06-01-2025,Regular
+C01172,Customer_1172,customer1172@example.com,Kolkata,West Bengal,07-01-2025,Premium
+C00216,Customer_216,customer216@example.com,Mumbai,Maharashtra,08-01-2025,Premium
+C00801,Customer_801,customer801@example.com,Hyderabad,Telangana,08-01-2025,Premium
+C01029,Customer_1029,customer1029@example.com,Lucknow,Uttar Pradesh,08-01-2025,Regular
+C00641,Customer_641,customer641@example.com,Lucknow,Uttar Pradesh,09-01-2025,Premium
+C00861,Customer_861,customer861@example.com,Mumbai,Maharashtra,11-01-2025,Premium
+C00983,Customer_983,customer983@example.com,Ahmedabad,Gujarat,11-01-2025,Premium
+C00518,Customer_518,customer518@example.com,Delhi,Delhi,12-01-2025,Regular
+C00697,Customer_697,customer697@example.com,Noida,Uttar Pradesh,12-01-2025,Regular
+C00871,Customer_871,customer871@example.com,Chennai,Tamil Nadu,13-01-2025,Regular
+C00031,Customer_31,customer31@example.com,Noida,Uttar Pradesh,14-01-2025,Premium
+C01086,Customer_1086,customer1086@example.com,Delhi,Delhi,14-01-2025,Premium
+C00439,Customer_439,customer439@example.com,Kolkata,West Bengal,15-01-2025,Regular
+C00189,Customer_189,customer189@example.com,Lucknow,Uttar Pradesh,16-01-2025,Regular
+C00256,Customer_256,customer256@example.com,Noida,Uttar Pradesh,16-01-2025,Regular
+C00180,Customer_180,customer180@example.com,Mumbai,Maharashtra,18-01-2025,Regular
+C01147,Customer_1147,customer1147@example.com,Bengaluru,Karnataka,18-01-2025,Premium
+C00617,Customer_617,customer617@example.com,Noida,Uttar Pradesh,19-01-2025,New
+C01022,Customer_1022,customer1022@example.com,Lucknow,Uttar Pradesh,19-01-2025,New
+C00992,Customer_992,customer992@example.com,Delhi,Delhi,20-01-2025,New
+C01176,Customer_1176,customer1176@example.com,Kolkata,West Bengal,20-01-2025,Premium
+C00689,Customer_689,customer689@example.com,Noida,Uttar Pradesh,21-01-2025,Premium
+C01181,Customer_1181,customer1181@example.com,Jaipur,Rajasthan,21-01-2025,New
+C01174,Customer_1174,customer1174@example.com,Hyderabad,Telangana,22-01-2025,Regular
+C00895,Customer_895,customer895@example.com,Chennai,Tamil Nadu,23-01-2025,Regular
+C00549,Customer_549,customer549@example.com,Meerut,Uttar Pradesh,25-01-2025,New
+C00021,Customer_21,customer21@example.com,Mumbai,Maharashtra,28-01-2025,Regular
+C00117,Customer_117,customer117@example.com,Delhi,Delhi,28-01-2025,Premium
+C00837,Customer_837,customer837@example.com,Hyderabad,Telangana,28-01-2025,Premium
+C00934,Customer_934,customer934@example.com,Mumbai,Maharashtra,30-01-2025,Regular
+C00007,Customer_7,customer7@example.com,Lucknow,Uttar Pradesh,31-01-2025,Regular
+C00602,Customer_602,customer602@example.com,Noida,Uttar Pradesh,31-01-2025,Premium
+C00371,Customer_371,customer371@example.com,Ahmedabad,Gujarat,01-02-2025,New
+C00567,Customer_567,customer567@example.com,Ahmedabad,Gujarat,01-02-2025,New
+C01088,Customer_1088,customer1088@example.com,Bengaluru,Karnataka,01-02-2025,Premium
+C00357,Customer_357,customer357@example.com,Lucknow,Uttar Pradesh,02-02-2025,New
+C00064,Customer_64,customer64@example.com,Delhi,Delhi,03-02-2025,Premium
+C00911,Customer_911,customer911@example.com,Hyderabad,Telangana,03-02-2025,Regular
+C01087,Customer_1087,customer1087@example.com,Noida,Uttar Pradesh,03-02-2025,New
+C00160,Customer_160,customer160@example.com,Noida,Uttar Pradesh,07-02-2025,New
+C00574,Customer_574,customer574@example.com,Kolkata,West Bengal,07-02-2025,Premium
+C00185,Customer_185,customer185@example.com,Delhi,Delhi,11-02-2025,New
+C00432,Customer_432,customer432@example.com,Mumbai,Maharashtra,11-02-2025,Regular
+C00529,Customer_529,customer529@example.com,Chennai,Tamil Nadu,11-02-2025,Premium
+C00779,Customer_779,customer779@example.com,Meerut,Uttar Pradesh,11-02-2025,Premium
+C00935,Customer_935,customer935@example.com,Delhi,Delhi,11-02-2025,New
+C00001,Customer_1,customer1@example.com,Mumbai,Maharashtra,12-02-2025,New
+C00639,Customer_639,customer639@example.com,Jaipur,Rajasthan,12-02-2025,Premium
+C00367,Customer_367,customer367@example.com,Noida,Uttar Pradesh,13-02-2025,Regular
+C01106,Customer_1106,customer1106@example.com,Lucknow,Uttar Pradesh,13-02-2025,Premium
+C01160,Customer_1160,customer1160@example.com,Meerut,Uttar Pradesh,13-02-2025,Premium
+C00418,Customer_418,customer418@example.com,Meerut,Uttar Pradesh,15-02-2025,Regular
+C00201,Customer_201,customer201@example.com,Noida,Uttar Pradesh,16-02-2025,Regular
+C00621,Customer_621,customer621@example.com,Kolkata,West Bengal,16-02-2025,New
+C00957,Customer_957,customer957@example.com,Delhi,Delhi,16-02-2025,Premium
+C00025,Customer_25,customer25@example.com,Lucknow,Uttar Pradesh,17-02-2025,New
+C00105,Customer_105,customer105@example.com,Hyderabad,Telangana,17-02-2025,New
+C00301,Customer_301,customer301@example.com,Jaipur,Rajasthan,17-02-2025,Regular
+C01048,Customer_1048,customer1048@example.com,Mumbai,Maharashtra,17-02-2025,New
+C00299,Customer_299,customer299@example.com,Kolkata,West Bengal,18-02-2025,Premium
+C00056,Customer_56,customer56@example.com,Hyderabad,Telangana,19-02-2025,New
+C00383,Customer_383,customer383@example.com,Pune,Maharashtra,19-02-2025,New
+C00749,Customer_749,customer749@example.com,Kolkata,West Bengal,19-02-2025,Regular
+C00403,Customer_403,customer403@example.com,Lucknow,Uttar Pradesh,20-02-2025,Premium
+C00139,Customer_139,customer139@example.com,Chennai,Tamil Nadu,21-02-2025,Regular
+C00345,Customer_345,customer345@example.com,Chennai,Tamil Nadu,21-02-2025,New
+C00606,Customer_606,customer606@example.com,Jaipur,Rajasthan,21-02-2025,Regular
+C00863,Customer_863,customer863@example.com,Kolkata,West Bengal,21-02-2025,New
+C00080,Customer_80,customer80@example.com,Kolkata,West Bengal,22-02-2025,Premium
+C00708,Customer_708,customer708@example.com,Jaipur,Rajasthan,22-02-2025,New
+C00238,Customer_238,customer238@example.com,Jaipur,Rajasthan,23-02-2025,Premium
+C00459,Customer_459,customer459@example.com,Kolkata,West Bengal,23-02-2025,Regular
+C00008,Customer_8,customer8@example.com,Unknown,Uttar Pradesh,25-02-2025,Regular
+C00053,Customer_53,customer53@example.com,Ahmedabad,Gujarat,25-02-2025,Regular
+C00495,Customer_495,customer495@example.com,Bengaluru,Karnataka,26-02-2025,New
+C00715,Customer_715,customer715@example.com,Hyderabad,Telangana,26-02-2025,New
+C01142,Customer_1142,customer1142@example.com,Hyderabad,Telangana,26-02-2025,Premium
+C01118,Customer_1118,customer1118@example.com,Jaipur,Rajasthan,01-03-2025,Premium
+C00707,Customer_707,customer707@example.com,Hyderabad,Telangana,02-03-2025,Premium
+C00627,Customer_627,customer627@example.com,Delhi,Delhi,04-03-2025,Regular
+C00993,Customer_993,customer993@example.com,Unknown,Rajasthan,04-03-2025,Regular
+C00990,Customer_990,customer990@example.com,Delhi,Delhi,05-03-2025,New
+C00346,Customer_346,customer346@example.com,Noida,Uttar Pradesh,06-03-2025,unknown
+C00242,Customer_242,customer242@example.com,Hyderabad,Telangana,07-03-2025,Regular
+C00842,Customer_842,customer842@example.com,Delhi,Delhi,07-03-2025,Regular
+C01103,Customer_1103,customer1103@example.com,Chennai,Tamil Nadu,08-03-2025,Premium
+C00868,Customer_868,customer868@example.com,Meerut,Uttar Pradesh,09-03-2025,Regular
+C00358,Customer_358,customer358@example.com,Noida,Uttar Pradesh,10-03-2025,Regular
+C00506,Customer_506,customer506@example.com,Hyderabad,Telangana,10-03-2025,Regular
+C00789,Customer_789,customer789@example.com,Kolkata,West Bengal,10-03-2025,New
+C00343,Customer_343,customer343@example.com,Bengaluru,Karnataka,11-03-2025,Regular
+C00430,Customer_430,customer430@example.com,Lucknow,Uttar Pradesh,11-03-2025,New
+C00642,Customer_642,customer642@example.com,Pune,Maharashtra,11-03-2025,Regular
+C00426,Customer_426,customer426@example.com,Noida,Uttar Pradesh,12-03-2025,Premium
+C01148,Customer_1148,customer1148@example.com,Lucknow,Uttar Pradesh,12-03-2025,New
+C00298,Customer_298,customer298@example.com,Hyderabad,Telangana,13-03-2025,Premium
+C00630,Customer_630,customer630@example.com,Kolkata,West Bengal,13-03-2025,New
+C00046,Customer_46,customer46@example.com,Chennai,Tamil Nadu,15-03-2025,Regular
+C00214,Customer_214,customer214@example.com,Meerut,Uttar Pradesh,15-03-2025,New
+C00236,Customer_236,customer236@example.com,Lucknow,Uttar Pradesh,15-03-2025,Regular
+C00327,Customer_327,customer327@example.com,Bengaluru,Karnataka,15-03-2025,New
+C00667,Customer_667,customer667@example.com,Chennai,Tamil Nadu,18-03-2025,New
+C00168,Customer_168,customer168@example.com,Chennai,Tamil Nadu,19-03-2025,Regular
+C00787,Customer_787,customer787@example.com,Lucknow,Uttar Pradesh,24-03-2025,Regular
+C00083,Customer_83,customer83@example.com,Chennai,Tamil Nadu,25-03-2025,Premium
+C00713,Customer_713,customer713@example.com,Hyderabad,Telangana,25-03-2025,Premium
+C00257,Customer_257,customer257@example.com,Meerut,Uttar Pradesh,27-03-2025,Premium
+C01098,Customer_1098,customer1098@example.com,Jaipur,Rajasthan,27-03-2025,New
+C00982,Customer_982,customer982@example.com,Mumbai,Maharashtra,29-03-2025,Regular
+C01169,Customer_1169,customer1169@example.com,Chennai,Tamil Nadu,30-03-2025,New
+C01144,Customer_1144,customer1144@example.com,Meerut,Uttar Pradesh,01-04-2025,Regular
+C00014,Customer_14,customer14@example.com,Pune,Maharashtra,02-04-2025,Regular
+C00632,Customer_632,customer632@example.com,Chennai,Tamil Nadu,02-04-2025,Premium
+C01163,Customer_1163,customer1163@example.com,Lucknow,Uttar Pradesh,03-04-2025,New
+C01167,Customer_1167,customer1167@example.com,Hyderabad,Telangana,03-04-2025,Regular
+C01186,Customer_1186,customer1186@example.com,Delhi,Delhi,03-04-2025,Premium
+C00262,Customer_262,customer262@example.com,Bengaluru,Karnataka,04-04-2025,Regular
+C00397,Customer_397,customer397@example.com,Lucknow,Uttar Pradesh,05-04-2025,New
+C00151,Customer_151,customer151@example.com,Pune,Maharashtra,06-04-2025,Regular
+C00019,Customer_19,customer19@example.com,Meerut,Uttar Pradesh,07-04-2025,Regular
+C00520,Customer_520,customer520@example.com,Chennai,Tamil Nadu,07-04-2025,Premium
+C00167,Customer_167,customer167@example.com,Hyderabad,Telangana,09-04-2025,Premium
+C00241,Customer_241,customer241@example.com,Hyderabad,Telangana,09-04-2025,New
+C00194,Customer_194,customer194@example.com,Delhi,Delhi,11-04-2025,Premium
+C00042,Customer_42,customer42@example.com,Mumbai,Maharashtra,12-04-2025,Regular
+C00045,Customer_45,customer45@example.com,Ahmedabad,Gujarat,12-04-2025,Regular
+C01123,Customer_1123,customer1123@example.com,Lucknow,Uttar Pradesh,12-04-2025,Premium
+C01143,Customer_1143,customer1143@example.com,Lucknow,Uttar Pradesh,12-04-2025,Premium
+C00291,Customer_291,customer291@example.com,Mumbai,Maharashtra,13-04-2025,Regular
+C00408,Customer_408,customer408@example.com,Ahmedabad,Gujarat,16-04-2025,New
+C00540,Customer_540,customer540@example.com,Chennai,Tamil Nadu,16-04-2025,Premium
+C00825,Customer_825,customer825@example.com,Noida,Uttar Pradesh,16-04-2025,Regular
+C00434,Customer_434,customer434@example.com,Ahmedabad,Gujarat,17-04-2025,New
+C00508,Customer_508,customer508@example.com,Kolkata,West Bengal,17-04-2025,Premium
+C00543,Customer_543,customer543@example.com,Bengaluru,Karnataka,19-04-2025,Regular
+C01104,Customer_1104,customer1104@example.com,Mumbai,Maharashtra,19-04-2025,New
+C00512,Customer_512,customer512@example.com,Meerut,Uttar Pradesh,21-04-2025,Regular
+C00750,Customer_750,customer750@example.com,Chennai,Tamil Nadu,21-04-2025,Premium
+C00295,Customer_295,customer295@example.com,Meerut,Uttar Pradesh,23-04-2025,Regular
+C00563,Customer_563,customer563@example.com,Meerut,Uttar Pradesh,23-04-2025,New
+C01084,Customer_1084,customer1084@example.com,Hyderabad,Telangana,23-04-2025,New
+C00572,Customer_572,customer572@example.com,Noida,Uttar Pradesh,24-04-2025,Premium
+C00922,Customer_922,customer922@example.com,Ahmedabad,Gujarat,25-04-2025,Premium
+C00942,Customer_942,customer942@example.com,Bengaluru,Karnataka,26-04-2025,Regular
+C01018,Customer_1018,customer1018@example.com,Noida,Uttar Pradesh,26-04-2025,New
+C00325,Customer_325,customer325@example.com,Noida,Uttar Pradesh,28-04-2025,Premium
+C00428,Customer_428,customer428@example.com,Hyderabad,Telangana,29-04-2025,New
+C00774,Customer_774,customer774@example.com,Lucknow,Uttar Pradesh,29-04-2025,Premium
+C00390,Customer_390,customer390@example.com,Hyderabad,Telangana,30-04-2025,Premium
+C00579,Customer_579,customer579@example.com,Mumbai,Maharashtra,30-04-2025,New
+C00280,Customer_280,customer280@example.com,Ahmedabad,Gujarat,01-05-2025,Regular
+C00441,Customer_441,customer441@example.com,Mumbai,Maharashtra,01-05-2025,New
+C00928,Customer_928,customer928@example.com,Mumbai,Maharashtra,01-05-2025,New
+C00948,Customer_948,customer948@example.com,Mumbai,Maharashtra,01-05-2025,New
+C00575,Customer_575,customer575@example.com,Lucknow,Uttar Pradesh,02-05-2025,Premium
+C00655,Customer_655,customer655@example.com,Pune,Maharashtra,02-05-2025,New
+C00073,Customer_73,customer73@example.com,Noida,Uttar Pradesh,03-05-2025,Regular
+C00657,Customer_657,customer657@example.com,Ahmedabad,Gujarat,03-05-2025,Regular
+C00776,Customer_776,customer776@example.com,Hyderabad,Telangana,03-05-2025,New
+C01075,Customer_1075,customer1075@example.com,Meerut,Uttar Pradesh,03-05-2025,Premium
+C00780,Customer_780,customer780@example.com,Noida,Uttar Pradesh,05-05-2025,Regular
+C00116,Customer_116,customer116@example.com,Chennai,Tamil Nadu,06-05-2025,New
+C00521,Customer_521,customer521@example.com,Lucknow,Uttar Pradesh,06-05-2025,New
+C00305,Customer_305,customer305@example.com,Noida,Uttar Pradesh,07-05-2025,Regular
+C00003,Customer_3,customer3@example.com,Chennai,Tamil Nadu,08-05-2025,Regular
+C00646,Customer_646,customer646@example.com,Bengaluru,Karnataka,08-05-2025,Regular
+C00853,Customer_853,customer853@example.com,Unknown,Uttar Pradesh,08-05-2025,Regular
+C00334,Customer_334,customer334@example.com,Kolkata,West Bengal,10-05-2025,Premium
+C01049,Customer_1049,customer1049@example.com,Noida,Uttar Pradesh,10-05-2025,Regular
+C01099,Customer_1099,customer1099@example.com,Hyderabad,Telangana,10-05-2025,Premium
+C01166,Customer_1166,customer1166@example.com,Delhi,Delhi,10-05-2025,New
+C00743,Customer_743,customer743@example.com,Pune,Maharashtra,12-05-2025,New
+C00640,Customer_640,customer640@example.com,Delhi,Delhi,15-05-2025,Premium
+C00867,Customer_867,customer867@example.com,Lucknow,Uttar Pradesh,15-05-2025,Regular
+C00607,Customer_607,customer607@example.com,Chennai,Tamil Nadu,16-05-2025,New
+C00246,Customer_246,customer246@example.com,Noida,Uttar Pradesh,17-05-2025,Regular
+C00252,Customer_252,customer252@example.com,Noida,Uttar Pradesh,17-05-2025,Regular
+C01195,Customer_1195,customer1195@example.com,Noida,Uttar Pradesh,22-05-2025,New
+C00829,Customer_829,customer829@example.com,Meerut,Uttar Pradesh,23-05-2025,New
+C00198,Customer_198,customer198@example.com,Lucknow,Uttar Pradesh,24-05-2025,Premium
+C00704,Customer_704,customer704@example.com,Pune,Maharashtra,24-05-2025,Regular
+C00949,Customer_949,customer949@example.com,Kolkata,West Bengal,24-05-2025,New
+C00279,Customer_279,customer279@example.com,Lucknow,Uttar Pradesh,25-05-2025,New
+C01071,Customer_1071,customer1071@example.com,Lucknow,Uttar Pradesh,25-05-2025,Premium
+C01193,Customer_1193,customer1193@example.com,Bengaluru,Karnataka,25-05-2025,Premium
+C00912,Customer_912,customer912@example.com,Hyderabad,Telangana,26-05-2025,Premium
+C00858,Customer_858,customer858@example.com,Jaipur,Rajasthan,28-05-2025,New
+C00406,Customer_406,customer406@example.com,Delhi,Delhi,29-05-2025,Premium
+C01152,Customer_1152,customer1152@example.com,Kolkata,West Bengal,29-05-2025,Regular
+C00817,Customer_817,customer817@example.com,Mumbai,Maharashtra,30-05-2025,Premium
+C00896,Customer_896,customer896@example.com,Jaipur,Rajasthan,31-05-2025,Regular
+C00452,Customer_452,customer452@example.com,Bengaluru,Karnataka,03-06-2025,Premium
+C01120,Customer_1120,customer1120@example.com,Chennai,Tamil Nadu,03-06-2025,Regular
+C00502,Customer_502,customer502@example.com,Kolkata,West Bengal,05-06-2025,Premium
+C00662,Customer_662,customer662@example.com,Kolkata,West Bengal,05-06-2025,New
+C00876,Customer_876,customer876@example.com,Noida,Uttar Pradesh,06-06-2025,Premium
+C00956,Customer_956,customer956@example.com,Delhi,Delhi,06-06-2025,Regular
+C00846,Customer_846,customer846@example.com,Ahmedabad,Gujarat,08-06-2025,Premium
+C00181,Customer_181,customer181@example.com,Meerut,Uttar Pradesh,09-06-2025,New
+C00803,Customer_803,customer803@example.com,Mumbai,Maharashtra,09-06-2025,New
+C00179,Customer_179,customer179@example.com,Mumbai,Maharashtra,10-06-2025,New
+C01021,Customer_1021,customer1021@example.com,Hyderabad,Telangana,11-06-2025,Regular
+C00024,Customer_24,customer24@example.com,Chennai,Tamil Nadu,12-06-2025,Regular
+C00182,Customer_182,customer182@example.com,Bengaluru,Karnataka,12-06-2025,Premium
+C01150,Customer_1150,customer1150@example.com,Bengaluru,Karnataka,12-06-2025,New
+C00652,Customer_652,customer652@example.com,Lucknow,Uttar Pradesh,14-06-2025,New
+C00152,Customer_152,customer152@example.com,Delhi,Delhi,15-06-2025,Premium
+C00692,Customer_692,customer692@example.com,Pune,Maharashtra,15-06-2025,Premium
+C00939,Customer_939,customer939@example.com,Bengaluru,Karnataka,15-06-2025,New
+C00414,Customer_414,customer414@example.com,Lucknow,Uttar Pradesh,16-06-2025,New
+C00816,Customer_816,customer816@example.com,Kolkata,West Bengal,16-06-2025,Premium
+C00370,Customer_370,customer370@example.com,Lucknow,Uttar Pradesh,17-06-2025,New
+C00913,Customer_913,customer913@example.com,Ahmedabad,Gujarat,20-06-2025,New
+C00110,Customer_110,customer110@example.com,Chennai,Tamil Nadu,21-06-2025,Premium
+C00296,Customer_296,customer296@example.com,Ahmedabad,Gujarat,21-06-2025,Premium
+C00714,Customer_714,customer714@example.com,Lucknow,Uttar Pradesh,21-06-2025,Premium
+C00603,Customer_603,customer603@example.com,Jaipur,Rajasthan,22-06-2025,Premium
+C00866,Customer_866,customer866@example.com,Ahmedabad,Gujarat,22-06-2025,Premium
+C00554,Customer_554,customer554@example.com,Bengaluru,Karnataka,26-06-2025,New
+C01034,Customer_1034,customer1034@example.com,Lucknow,Uttar Pradesh,26-06-2025,Premium
+C00101,Customer_101,customer101@example.com,Pune,Maharashtra,27-06-2025,New
+C00577,Customer_577,customer577@example.com,Chennai,Tamil Nadu,28-06-2025,New
+C00695,Customer_695,customer695@example.com,Meerut,Uttar Pradesh,28-06-2025,Regular
+C00420,Customer_420,customer420@example.com,Delhi,Delhi,29-06-2025,Premium
+C01057,Customer_1057,customer1057@example.com,Meerut,Uttar Pradesh,29-06-2025,New
+C00854,Customer_854,customer854@example.com,Noida,Uttar Pradesh,01-07-2025,New
+C01082,Customer_1082,customer1082@example.com,Pune,Maharashtra,01-07-2025,Premium
+C00677,Customer_677,customer677@example.com,Unknown,Tamil Nadu,04-07-2025,Premium
+C00162,Customer_162,customer162@example.com,Jaipur,Rajasthan,05-07-2025,Regular
+C00321,Customer_321,customer321@example.com,Lucknow,Uttar Pradesh,05-07-2025,Premium
+C00974,Customer_974,customer974@example.com,Mumbai,Maharashtra,05-07-2025,Regular
+C00585,Customer_585,customer585@example.com,Noida,Uttar Pradesh,06-07-2025,New
+C00402,Customer_402,customer402@example.com,Kolkata,West Bengal,07-07-2025,Regular
+C00765,Customer_765,customer765@example.com,Delhi,Delhi,07-07-2025,Regular
+C00782,Customer_782,customer782@example.com,Bengaluru,Karnataka,07-07-2025,Regular
+C00265,Customer_265,customer265@example.com,Meerut,Uttar Pradesh,09-07-2025,New
+C00986,Customer_986,customer986@example.com,Ahmedabad,Gujarat,09-07-2025,Regular
+C00503,Customer_503,customer503@example.com,Mumbai,Maharashtra,10-07-2025,unknown
+C01007,Customer_1007,customer1007@example.com,Mumbai,Maharashtra,10-07-2025,New
+C00995,Customer_995,customer995@example.com,Bengaluru,Karnataka,12-07-2025,Regular
+C01083,Customer_1083,customer1083@example.com,Noida,Uttar Pradesh,12-07-2025,Regular
+C00226,Customer_226,customer226@example.com,Noida,Uttar Pradesh,13-07-2025,Premium
+C00293,Customer_293,customer293@example.com,Pune,Maharashtra,13-07-2025,New
+C00631,Customer_631,customer631@example.com,Hyderabad,Telangana,13-07-2025,Regular
+C00132,Customer_132,customer132@example.com,Hyderabad,Telangana,14-07-2025,New
+C00012,Customer_12,customer12@example.com,Bengaluru,Karnataka,15-07-2025,New
+C00219,Customer_219,customer219@example.com,Kolkata,West Bengal,16-07-2025,Premium
+C00431,Customer_431,customer431@example.com,Noida,Uttar Pradesh,16-07-2025,Premium
+C00591,Customer_591,customer591@example.com,Jaipur,Rajasthan,16-07-2025,Premium
+C00758,Customer_758,customer758@example.com,Bengaluru,Karnataka,19-07-2025,Regular
+C00361,Customer_361,customer361@example.com,Mumbai,Maharashtra,20-07-2025,New
+C01114,Customer_1114,customer1114@example.com,Meerut,Uttar Pradesh,21-07-2025,Premium
+C00235,Customer_235,customer235@example.com,Bengaluru,Karnataka,22-07-2025,Regular
+C00340,Customer_340,customer340@example.com,Kolkata,West Bengal,24-07-2025,Regular
+C00883,Customer_883,customer883@example.com,Kolkata,West Bengal,24-07-2025,Regular
+C01074,Customer_1074,customer1074@example.com,Bengaluru,Karnataka,24-07-2025,New
+C00174,Customer_174,customer174@example.com,Noida,Uttar Pradesh,25-07-2025,New
+C00191,Customer_191,customer191@example.com,Delhi,Delhi,25-07-2025,New
+C00377,Customer_377,customer377@example.com,Mumbai,Maharashtra,25-07-2025,New
+C00382,Customer_382,customer382@example.com,Noida,Uttar Pradesh,25-07-2025,Regular
+C00143,Customer_143,customer143@example.com,Chennai,Tamil Nadu,26-07-2025,Regular
+C00468,Customer_468,customer468@example.com,Chennai,Tamil Nadu,29-07-2025,Premium
+C00955,Customer_955,customer955@example.com,Delhi,Delhi,29-07-2025,Premium
+C00937,Customer_937,customer937@example.com,Jaipur,Rajasthan,30-07-2025,Premium
+C00347,Customer_347,customer347@example.com,Noida,Uttar Pradesh,04-08-2025,New
+C00463,Customer_463,customer463@example.com,Bengaluru,Karnataka,04-08-2025,Regular
+C01027,Customer_1027,customer1027@example.com,Pune,Maharashtra,05-08-2025,Regular
+C00320,Customer_320,customer320@example.com,Ahmedabad,Gujarat,06-08-2025,Regular
+C01014,Customer_1014,customer1014@example.com,Jaipur,Rajasthan,08-08-2025,Premium
+C00388,Customer_388,customer388@example.com,Meerut,Uttar Pradesh,09-08-2025,Regular
+C00170,Customer_170,customer170@example.com,Bengaluru,Karnataka,10-08-2025,Premium
+C00916,Customer_916,customer916@example.com,Pune,Maharashtra,10-08-2025,New
+C00965,Customer_965,customer965@example.com,Bengaluru,Karnataka,10-08-2025,Regular
+C01061,Customer_1061,customer1061@example.com,Ahmedabad,Gujarat,10-08-2025,Premium
+C00967,Customer_967,customer967@example.com,Meerut,Uttar Pradesh,11-08-2025,New
+C00892,Customer_892,customer892@example.com,Unknown,Delhi,12-08-2025,Regular
+C00224,Customer_224,customer224@example.com,Hyderabad,Telangana,13-08-2025,Regular
+C00720,Customer_720,customer720@example.com,Hyderabad,Telangana,13-08-2025,Premium
+C00137,Customer_137,customer137@example.com,Mumbai,Maharashtra,16-08-2025,Premium
+C00342,Customer_342,customer342@example.com,Noida,Uttar Pradesh,16-08-2025,Premium
+C00527,Customer_527,customer527@example.com,Kolkata,West Bengal,16-08-2025,Regular
+C00688,Customer_688,customer688@example.com,Meerut,Uttar Pradesh,17-08-2025,New
+C00724,Customer_724,customer724@example.com,Noida,Uttar Pradesh,17-08-2025,Premium
+C00905,Customer_905,customer905@example.com,Mumbai,Maharashtra,17-08-2025,New
+C00100,Customer_100,customer100@example.com,Pune,Maharashtra,19-08-2025,Premium
+C00850,Customer_850,customer850@example.com,Pune,Maharashtra,19-08-2025,New
+C00605,Customer_605,customer605@example.com,Hyderabad,Telangana,21-08-2025,New
+C00233,Customer_233,customer233@example.com,Delhi,Delhi,24-08-2025,Premium
+C00032,Customer_32,customer32@example.com,Pune,Maharashtra,25-08-2025,Regular
+C00104,Customer_104,customer104@example.com,Ahmedabad,Gujarat,27-08-2025,Regular
+C00613,Customer_613,customer613@example.com,Chennai,Tamil Nadu,27-08-2025,Premium
+C00023,Customer_23,customer23@example.com,Delhi,Delhi,28-08-2025,New
+C00202,Customer_202,customer202@example.com,Hyderabad,Telangana,29-08-2025,Regular
+C00006,Customer_6,customer6@example.com,Kolkata,West Bengal,02-09-2025,Regular
+C01194,Customer_1194,customer1194@example.com,Noida,Uttar Pradesh,02-09-2025,Regular
+C01066,Customer_1066,customer1066@example.com,Lucknow,Uttar Pradesh,03-09-2025,Premium
+C01135,Customer_1135,customer1135@example.com,Mumbai,Maharashtra,03-09-2025,Premium
+C00625,Customer_625,customer625@example.com,Hyderabad,Telangana,04-09-2025,Regular
+C01085,Customer_1085,customer1085@example.com,Noida,Uttar Pradesh,05-09-2025,Regular
+C00297,Customer_297,customer297@example.com,Bengaluru,Karnataka,06-09-2025,Regular
+C00873,Customer_873,customer873@example.com,Bengaluru,Karnataka,06-09-2025,New
+C00447,Customer_447,customer447@example.com,Kolkata,West Bengal,07-09-2025,Regular
+C00457,Customer_457,customer457@example.com,Pune,Maharashtra,07-09-2025,Regular
+C01115,Customer_1115,customer1115@example.com,Hyderabad,Telangana,07-09-2025,Premium
+C00599,Customer_599,customer599@example.com,Lucknow,Uttar Pradesh,08-09-2025,New
+C00915,Customer_915,customer915@example.com,Jaipur,Rajasthan,09-09-2025,Premium
+C00838,Customer_838,customer838@example.com,Lucknow,Uttar Pradesh,10-09-2025,Regular
+C00614,Customer_614,customer614@example.com,Mumbai,Maharashtra,11-09-2025,New
+C00785,Customer_785,customer785@example.com,Meerut,Uttar Pradesh,11-09-2025,Regular
+C00914,Customer_914,customer914@example.com,Mumbai,Maharashtra,11-09-2025,Regular
+C00623,Customer_623,customer623@example.com,Meerut,Uttar Pradesh,12-09-2025,Regular
+C00386,Customer_386,customer386@example.com,Jaipur,Rajasthan,13-09-2025,Premium
+C00981,Customer_981,customer981@example.com,Meerut,Uttar Pradesh,15-09-2025,Regular
+C00541,Customer_541,customer541@example.com,Noida,Uttar Pradesh,16-09-2025,New
+C00544,Customer_544,customer544@example.com,Ahmedabad,Gujarat,17-09-2025,Premium
+C01188,Customer_1188,customer1188@example.com,Lucknow,Uttar Pradesh,17-09-2025,Premium
+C00810,Customer_810,customer810@example.com,Mumbai,Maharashtra,18-09-2025,Regular
+C01023,Customer_1023,customer1023@example.com,Hyderabad,Telangana,18-09-2025,Regular
+C00178,Customer_178,customer178@example.com,Noida,Uttar Pradesh,19-09-2025,Regular
+C01130,Customer_1130,customer1130@example.com,Delhi,Delhi,19-09-2025,Regular
+C00813,Customer_813,customer813@example.com,Kolkata,West Bengal,20-09-2025,Premium
+C00999,Customer_999,customer999@example.com,Kolkata,West Bengal,20-09-2025,Regular
+C00711,Customer_711,customer711@example.com,Noida,Uttar Pradesh,21-09-2025,Regular
+C00528,Customer_528,customer528@example.com,Delhi,Delhi,22-09-2025,Regular
+C00405,Customer_405,customer405@example.com,Pune,Maharashtra,24-09-2025,Regular
+C00673,Customer_673,customer673@example.com,Bengaluru,Karnataka,24-09-2025,Regular
+C00668,Customer_668,customer668@example.com,Kolkata,West Bengal,25-09-2025,New
+C01109,Customer_1109,customer1109@example.com,Chennai,Tamil Nadu,25-09-2025,New
+C00410,Customer_410,customer410@example.com,Jaipur,Rajasthan,26-09-2025,New
+C01131,Customer_1131,customer1131@example.com,Delhi,Delhi,26-09-2025,Premium
