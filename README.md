@@ -23,7 +23,7 @@ Tool Purpose :
 4. Power bi : Dashboard and Visualization / DAX 
 
 
-📂 Project Structure
+📂 Project Structure :- 
 
 Ecommerce-Sales-Analysis/
 │
@@ -58,29 +58,29 @@ Cleaned dataset columns.
 Prepared data for further analysis.
 
 2.  SQL – Data Analysis :- Used PostgreSQL to perform different types of queries.
-Joins
-CTEs
-Subqueries
-Window Functions
-Revenue Analysis
-Customer Analysis
-Product Analysis
+   -Joins.
+  -CTEs.
+  -Subqueries.
+  -Window Functions.
+  -Revenue Analysis.
+  -Customer Analysis.
+  -Product Analysis.
 
 3. Python – Data Analysis. 
 
-Used Python and Pandas for working with datasets.
-Data Loading.
-Data Cleaning.
-Data Manipulation.
-Exploratory Data Analysis.
+  -Used Python and Pandas for working with datasets.
+  -Data Loading.
+  -Data Cleaning.
+  -Data Manipulation.
+  -Exploratory Data Analysis.
 
 4. Power BI – Dashboard
-Created an interactive E-commerce Sales Dashboard to visualize business performance.
-Sales Performance.
-Customer Analysis.
-Product Analysis.
-Business KPIs.
-Interactive Visualizations.
+  -Created an interactive E-commerce Sales Dashboard to visualize business performance.
+  -Sales Performance.
+  -Customer Analysis.
+  -Product Analysis.
+  -Business KPIs.
+  -Interactive Visualizations.
 
 📊 Key Business Questions
 -What is the overall sales performance?
