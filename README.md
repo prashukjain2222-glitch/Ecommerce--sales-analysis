@@ -5,26 +5,26 @@ This is the end to end ecommerce sales analysis project built using Excel , Powe
 the main purpose of the project is to analyze ecommerce business data and understanding sales performance , customer behavior ,product performance , payments and returns 
 I worked with multiple datasets and used different data analytics tools to clean, analyze, and visualize the data.
 
-Project Objectives :
+## 🎯 Project Objectives
 
--Analyze overall sales performance.
--Identify top-performing products.
--Find the top 10 customers based on revenue.
--Analyze monthly sales trends.
--Understand customer purchasing behavior.
--Analyze payment transactions.
--Calculate cancelled orders percentage.
--Understand product returns.
+- Analyze overall sales performance.
+- Identify top-performing products.
+- Find the top 10 customers based on revenue.
+- Analyze monthly sales trends.
+- Understand customer purchasing behavior.
+- Analyze payment transactions.
+- Calculate cancelled orders percentage.
+- Understand product returns.
 
-Tool Purpose :
+## Tool Purpose :
 1. Microsoft excel : Data cleaning and analysis 
 2. Postgresql  : Data Querying and Analysis
 3. Python : Data Cleaning and Exploratory Data Analysis / using library : pandas , matplotlip , seaborn , numpy 
 4. Power bi : Dashboard and Visualization / DAX 
 
+## 📂 Project Structure
 
-📂 Project Structure :- 
-
+```text
 Ecommerce-Sales-Analysis/
 │
 ├── dataset/
@@ -48,53 +48,52 @@ Ecommerce-Sales-Analysis/
 │   └── portfolio project dashboard.pbix
 │
 └── README.md
+```
+## 🔍 Project Workflow
 
-🔍 Project Workflow
+### 1. Excel – Data Cleaning
+- Checked missing values.
+- Removed duplicate records.
+- Cleaned dataset columns.
+- Prepared data for further analysis.
 
-1. Excel –  Data Cleaning
-Checked missing values.
-Removed duplicate records.
-Cleaned dataset columns.
-Prepared data for further analysis.
+### 2. SQL – Data Analysis
+- Used PostgreSQL for data analysis.
+- Performed Joins.
+- Used CTEs and Subqueries.
+- Applied Window Functions.
+- Performed Revenue Analysis.
+- Analyzed Customers and Products.
 
-2.  SQL – Data Analysis :- Used PostgreSQL to perform different types of queries.
-   -Joins.
-  -CTEs.
-  -Subqueries.
-  -Window Functions.
-  -Revenue Analysis.
-  -Customer Analysis.
-  -Product Analysis.
+### 3. Python – Data Analysis
+- Used Python and Pandas.
+- Loaded datasets.
+- Performed Data Cleaning.
+- Performed Data Manipulation.
+- Conducted Exploratory Data Analysis (EDA).
 
-3. Python – Data Analysis. 
+### 4. Power BI – Dashboard
+- Created an interactive E-commerce Sales Dashboard.
+- Analyzed Sales Performance.
+- Performed Customer Analysis.
+- Analyzed Product Performance.
+- Created Business KPIs.
+- Added Interactive Visualizations.
 
-  -Used Python and Pandas for working with datasets.
-  -Data Loading.
-  -Data Cleaning.
-  -Data Manipulation.
-  -Exploratory Data Analysis.
 
-4. Power BI – Dashboard
-  -Created an interactive E-commerce Sales Dashboard to visualize business performance.
-  -Sales Performance.
-  -Customer Analysis.
-  -Product Analysis.
-  -Business KPIs.
-  -Interactive Visualizations.
+## 📊 Key Business Questions
+  - What is the overall sales performance?
+- Who are the top 10 customers by revenue?
+ - Which products generate the highest revenue?
+ - What are the monthly sales trends?
+ - What is the percentage of cancelled orders?
+ - which payment methods are commonly used?
+  -How many products are returned?
 
-📊 Key Business Questions
--What is the overall sales performance?
--Who are the top 10 customers by revenue?
--Which products generate the highest revenue?
--What are the monthly sales trends?
--What is the percentage of cancelled orders?
--which payment methods are commonly used?
--How many products are returned?
-
-📈 Dashboard
+# 📈 Dashboard
 The Power BI dashboard is available in the PowerBI folder.
 
-📚 Key Learnings
+# 📚 Key Learnings
 -Through this project, I gained practical experience in:
 -Data Cleaning and Preparation.
 -Writing SQL queries.
@@ -103,7 +102,7 @@ The Power BI dashboard is available in the PowerBI folder.
 -Understanding business problems through data.
 -Converting raw data into meaningful insights.
 
-👨‍💻 About Me
+# 👨‍💻 About Me
 
 Prashuk Jain
 
