@@ -19,7 +19,7 @@ I worked with multiple datasets and used different data analytics tools to clean
 ## Tool Purpose :
 1. Microsoft excel : Data cleaning and analysis 
 2. Postgresql  : Data Querying and Analysis
-3. Python : Data Cleaning and Exploratory Data Analysis / using library : pandas , matplotlip , seaborn , numpy 
+3. Python : Data Cleaning and Exploratory Data Analysis / using library : pandas , matplotlib , seaborn , numpy 
 4. Power bi : Dashboard and Visualization / DAX 
 
 ## 📂 Project Structure
@@ -83,15 +83,19 @@ Ecommerce-Sales-Analysis/
 
 ## 📊 Key Business Questions
   - What is the overall sales performance?
-- Who are the top 10 customers by revenue?
- - Which products generate the highest revenue?
- - What are the monthly sales trends?
- - What is the percentage of cancelled orders?
- - which payment methods are commonly used?
-  -How many products are returned?
+  - Who are the top 10 customers by revenue?
+  - Which products generate the highest revenue?
+  - What are the monthly sales trends?
+  - What is the percentage of cancelled orders?
+  - which payment methods are commonly used?
+  - How many products are returned?
+  - 
 
 # 📈 Dashboard
 The Power BI dashboard is available in the PowerBI folder.
+- Sales Dashboard.
+- Product performance analysis.
+- Orders and Payments analysis .
 
 ## 📚 Key Learnings
 
